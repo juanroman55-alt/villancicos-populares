@@ -1,0 +1,1775 @@
+{
+  "version": 2,
+  "aviso": "Letras de la zambomba de Jerez tomadas del cancionero del campus de Jerez (Universidad de Cádiz, 2025) y adaptadas al castellano. Pendientes de revisar.",
+  "fuentes": [
+    "https://jerez.uca.es/wp-content/uploads/2025/11/VILLANCICOS-zambomba-campus-Jerez-3-12-25.pdf"
+  ],
+  "villancicos": [
+    {
+      "id": "a-la-nanita-nana",
+      "numero": 1,
+      "titulo": "A la nanita nana",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "A la nanita nana,\nnanita ea, nanita ea,\nmi Jesús tiene sueño,\nbendito sea, bendito sea."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Fuentecilla que corres\nclara y sonora,\nruiseñor que en la selva\ncantando lloras,\ncallad mientras la cuna\nse balancea,\na la nanita nana,\nnanita ea."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "A la nanita nana,\nnanita ea, nanita ea,\nmi Jesús tiene sueño,\nbendito sea, bendito sea."
+        }
+      ]
+    },
+    {
+      "id": "a-la-orilla-de-una-fuente",
+      "numero": 2,
+      "titulo": "A la orilla de una fuente",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "A la orilla de una fuente\na una zagala yo vi;\ncon el ruido del agua\nyo me acerqué hacia allí.\nOí una voz que decía:\n—¡Ay de mí, ay de mí, ay de mí!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Era una pobre niña\ndejada de un pastor,\nque después de gozarla\nse fue y la abandonó.\nYo dije para mí entonces:\n—¡Qué dolor, qué dolor, qué dolor!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Yo me acerqué hacia ella\ny le dije mi intención.\nSe me quedó turbada\ny nada me contestó.\nYo dije para mí entonces:\n—¡Qué dolor, qué dolor, qué dolor!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "De un rosal que allí había\ntres rosas fui y le corté,\nse las puse en el pecho\ny las manos le apreté.\nElla me dijo a mí entonces:\n—¡Ay, Jesús, qué pesado es usted!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "La cogí de la mano\ny al campo me la llevé,\ny en su divino rostro\ntres besos fui y le solté.\nY ella me dijo a mí entonces:\n—¡Otros tres, otros tres, otros tres!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y después de gozarla,\nallí se me arrodilló\ny llorando me dijo:\n—No me olvides, por Dios, mira\nque si me olvidas…\n¡muero yo, muero yo, muero yo!"
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la fuente pone «dejaba de una pastó» y «aló se me arrodilló»; se ha transcrito «dejada de un pastor» y «allí se me arrodilló». Revisar."
+        }
+      ]
+    },
+    {
+      "id": "al-pasar-por-casablanca",
+      "numero": 3,
+      "titulo": "Al pasar por Casablanca",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Era un domingo de Ramos,\nla mora a paseo iba,\ny la cogieron los moros,\nse la llevaron cautiva."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Su hermano cogió un caballo\nde los mejores que había,\ny ha salido a buscarla\npor toda la morería."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al pasar por Casablanca,\npasé por la morería,\nyo vi una mora lavando,\nlavando en la fuente fría."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Yo le dije: mora bella,\nyo le dije: mora mía,\ndeja beber mi caballo\nde esa agua cristalina."
+        },
+        {
+          "tipo": "verso",
+          "texto": "No soy mora, caballero,\nque soy cristiana cautiva,\nme cautivaron los moros\ndía de Pascua Florida."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Si quieres venir a España,\naquí en mi caballería.\nLos pañuelos que yo lavo,\n¿dónde los dejaría?"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Los finos, finos de Holanda\nconmigo los llevaría,\ny los que no valieron nada\npor el río abajo irían."
+        },
+        {
+          "tipo": "verso",
+          "texto": "¿Y mi honra, caballero,\ndónde yo la dejaría?\nYo juro de no tocarte\nhasta los montes de Oliva."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al llegar a aquellos montes,\nla mora se echó a llorar.\n¿Por qué lloras, mora bella,\npor qué lloras, mora linda?"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Lloro porque en estos montes\nmi padre a cazar venía,\ncon mi hermano el Moralejo\ny toda su compañía."
+        },
+        {
+          "tipo": "verso",
+          "texto": "¡Ay, Dios mío, lo que oigo,\nVirgen sagrada, María!\nCreí que traía una esposa\ny traigo una hermana mía."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Abre, padre, los balcones,\nventanas y celosías,\nque ya apareció la reina\nque lloramos noche y día."
+        }
+      ]
+    },
+    {
+      "id": "la-marimorena",
+      "numero": 4,
+      "titulo": "Ande, ande, ande (La Marimorena)",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Los pastores no son hombres,\nque son ángeles del cielo,\ny en el parto de María\nellos fueron los primeros."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por allá abajito viene\nun pastor con su rebaño,\nya no le cansa el camino\nporque lo hace todos los años."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhan entrado los ratones\ny al pobre de San José\nle han roído los calzones."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhay estrella, sol y luna,\nla Virgen y San José\ny el Niño que está en la cuna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena. (bis)"
+        }
+      ]
+    },
+    {
+      "id": "calle-de-san-francisco",
+      "numero": 5,
+      "titulo": "Calle de San Francisco",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Calle de San Francisco,\nque es larga y serena,\ntiene cuatro farolas\ny bien merecías,\ny bien merecías\nlos cañones, los cañones\nde la artillería,\ny en medio un castillo\ndonde hombres, mujeres y niños\ndebían de estar.\nCalla, lengua,\ncalla, lengua,\ny no hables más."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Muchas, con el achaque\nde tomar el fresco,\nse asoman a la ventana\ny con gran contento\nsus madres las llaman:\n—¡Mariquilla, Mariquilla,\ncierra esa ventana!\n—¡Ya voy, mamá, que estoy viendo,\nque estoy viendo a la gente pasar!\nY era porque estaba\ncon el novio, con el novio\npelando la pava."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y estando yo en mi puerta\ny con otras dos\npasó un marinerito\ny me preguntó:\n—¿Dónde está la plaza?\nYo le dije, yo le dije\ncon mucha cachaza:"
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Vuelva usted la esquina,\ncalle de Medina,\ncalle Doña Blanca,\nderechito, derechito\nsale usted a la plaza\ndonde venden pan\ny también molletes.\nCuidadito, cuidadito\ncon aquella gente\nque roban pañuelos\ny la bolsa, y la bolsa\nque lleva el dinero."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La fuente da esta letra seguida, como prosa; el corte en versos es nuestro. Parece unir dos villancicos («Calle de San Francisco» y «Estando un marinerito»). Revisar."
+        }
+      ]
+    },
+    {
+      "id": "camina-la-virgen-pura",
+      "numero": 6,
+      "titulo": "Camina la Virgen pura",
+      "estrofas": [
+        {
+          "tipo": "indicacion",
+          "texto": "Al cantar se repiten todos los versos."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Camina la Virgen pura,\nviva el amor,\ncaminito de Belén,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Como el camino es tan largo,\nviva el amor,\npide el Niño de beber,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "No pidas agua, mi Niño,\nviva el amor,\nno pidas agua, Manuel,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Que los ríos vienen turbios,\nviva el amor,\ny no se pueden beber,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Allá arribita hay un huerto,\nviva el amor,\ny en el huerto un naranjel,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y el labrador que lo labra,\nviva el amor,\nes un ciego que no ve,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Ciego, dame una naranja,\nviva el amor,\npara el Niño entretener,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Entre usted, señora, y coja,\nviva el amor,\nlas que haya menester,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El Niño, como es tan niño,\nviva el amor,\ntodas las quiere coger,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen, como es tan pura,\nviva el amor,\nsolo ha cogido tres,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Una le ha dado al Niño,\nviva el amor,\ny otra le dio a San José,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y otra se ha quedado ella,\nviva el amor,\npara probarla también,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "A la salida del huerto,\nviva el amor,\ndice el ciego que ya ve,\nviva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "¿Quién ha sido esa señora,\nviva el amor,\nque ha hecho tanto bien?\nViva el laurel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Era la Virgen María,\nviva el amor,\ny el patriarca José,\nviva el laurel."
+        }
+      ]
+    },
+    {
+      "id": "campana-sobre-campana",
+      "numero": 7,
+      "titulo": "Campana sobre campana",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Campana sobre campana,\ny sobre campana una,\nasómate a la ventana,\nverás al Niño en la cuna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Recogido tu rebaño,\n¿a dónde vas, pastorcillo?\nVoy a llevar al portal\nrequesón, manteca y vino."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Campana sobre campana,\ny sobre campana dos,\nasómate a esa ventana,\nporque está naciendo Dios."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"
+        }
+      ]
+    },
+    {
+      "id": "cantaba-jose",
+      "numero": 8,
+      "titulo": "Cantaba José",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Descansando al lado de un pozo,\na la sombra de un ciprés, (bis)\nlos pastores se han parado\nantes de llegar a Belén."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Cantaba José,\nMaría lavaba\ntendiendo los trapos\npara que se secaran. (bis)\nEl Niño dormía,\nJosé le cantaba."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Una pareja de ángeles\nllegaron a toda prisa (bis)\na ver al Niño divino\ny a darle los buenos días."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Cantaba José,\nMaría lavaba\ntendiendo los trapos\npara que se secaran. (bis)\nEl Niño dormía,\nJosé le cantaba."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Estando todos los pastores\nhaciendo la cantinela, (bis)\nadorando al Rey del Cielo\nsobre su cuna más bella."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Cantaba José,\nMaría lavaba\ntendiendo los trapos\npara que se secaran. (bis)\nEl Niño dormía,\nJosé le cantaba."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Con su Niño en la rodilla\nJosé le está cantando, (bis)\nmientras María lavaba\nen un arroyo cercano."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Cantaba José,\nMaría lavaba\ntendiendo los trapos\npara que se secaran. (bis)\nEl Niño dormía,\nJosé le cantaba."
+        }
+      ]
+    },
+    {
+      "id": "de-las-doce-palabras",
+      "numero": 9,
+      "titulo": "De las doce palabras",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "De las doce palabras retorneadas,\ndime la una.\nLa una, la Virgen pura."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Las dos, las de Moisés,\ndonde Cristo puso los pies\npara ir a la Casa Santa\nde Jerusalén.\nSanto Varón,\ndame la vela que a ti te alumbra,\nque a mí me alumbra el sol\ny a usted la luna."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De las doce palabras retorneadas,\ndime las tres.\nLas tres, las tres Marías,\nla una, la Virgen pura."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Las dos, las de Moisés,\ndonde Cristo puso los pies\npara ir a la Casa Santa\nde Jerusalén.\nSanto Varón,\ndame la vela que a ti te alumbra,\nque a mí me alumbra el sol\ny a usted la luna."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De las doce palabras retorneadas,\ndime las seis.\nLas seis, las seis velas\nque salieron de Galilea,\nlas cinco, las cinco llagas,\nlas cuatro, los cuatro Evangelios,\nlas tres, las tres Marías,\nla una, la Virgen pura."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Las dos, las de Moisés,\ndonde Cristo puso los pies\npara ir a la Casa Santa\nde Jerusalén.\nSanto Varón,\ndame la vela que a ti te alumbra,\nque a mí me alumbra el sol\ny a usted la luna."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De las doce palabras retorneadas,\ndime las nueve.\nLas nueve, los nueve meses,\nlas ocho, los ocho gozos,\nlas siete, los siete dolores,\nlas seis, las seis velas\nque salieron de Galilea,\nlas cinco, las cinco llagas,\nlas cuatro, los cuatro Evangelios,\nlas tres, las tres Marías,\nla una, la Virgen pura."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Las dos, las de Moisés,\ndonde Cristo puso los pies\npara ir a la Casa Santa\nde Jerusalén.\nSanto Varón,\ndame la vela que a ti te alumbra,\nque a mí me alumbra el sol\ny a usted la luna."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De las doce palabras retorneadas,\ndime las doce.\nLas doce, los doce Apóstoles,\nlas once, las once vírgenes,\nlas diez, los diez mandamientos,\nlas nueve, los nueve meses,\nlas ocho, los ocho gozos,\nlas siete, los siete dolores,\nlas seis, las seis velas\nque salieron de Galilea,\nlas cinco, las cinco llagas,\nlas cuatro, los cuatro Evangelios,\nlas tres, las tres Marías,\nla una, la Virgen pura."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Las dos, las de Moisés,\ndonde Cristo puso los pies\npara ir a la Casa Santa\nde Jerusalén.\nSanto Varón,\ndame la vela que a ti te alumbra,\nque a mí me alumbra el sol\ny a usted la luna."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Reconstruido: en la fuente las estrofas están desordenadas y la de «las nueve» se corta en «los ocho gozos» (aquí se ha completado). «Las dos, las de Moisés» aparece siempre justo antes de «dame la vela», por eso va en el estribillo. No hay estrofas para 2, 4, 5, 7, 8, 10 ni 11. Revisar con quien lo cante."
+        }
+      ]
+    },
+    {
+      "id": "debajo-de-la-hoja",
+      "numero": 10,
+      "titulo": "Debajo de la hoja",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Debajo de la hoja\nde la lechuga\ntengo a mi amante malo\ncon calentura."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Ay, amor, ay, amor, ay, amante,\nay, amor, que no puedo olvidarte!\n¡Ay, amor, matita de romero,\nay, amor, que olvidarte no puedo!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Debajo de la hoja\nde la verbena\ntengo a mi amante malo,\nmira qué pena."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Ay, amor, ay, amor, ay, amante,\nay, amor, que no puedo olvidarte!\n¡Ay, amor, matita de romero,\nay, amor, que olvidarte no puedo!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Debajo de la hoja\ndel culantrillo\ntengo a mi amante malo\ncon tabardillo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Ay, amor, ay, amor, ay, amante,\nay, amor, que no puedo olvidarte!\n¡Ay, amor, matita de romero,\nay, amor, que olvidarte no puedo!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Debajo de la hoja\ndel perejil\ntengo a mi amante malo\ny se va a morir."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Ay, amor, ay, amor, ay, amante,\nay, amor, que no puedo olvidarte!\n¡Ay, amor, matita de romero,\nay, amor, que olvidarte no puedo!"
+        }
+      ]
+    },
+    {
+      "id": "del-terebol",
+      "numero": 11,
+      "titulo": "Del terebol",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Ya está el pájaro, madre,\npuesto en la esquina.\nDel terebol, tereverebol,\ncara, caracol, caracol,\npuesto en la esquina,\npuesto en la esquina,\nesperando que pase\nla golondrina."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Del terebol, tereverebol,\ncara, caracol, caracol,\nla golondrina, la golondrina.\nPues si soy golondrina,\ntú eres la rueca.\nDel terebol, tereverebol,\ncara, caracol, caracol,\ntú eres la rueca,\ntú eres la rueca,\nporque todos los domingos\nte pones hueca."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Del terebol, tereverebol,\ncara, caracol, caracol,\nte pones hueca, te pones hueca.\nPues si me pongo hueca,\npuedo ponerme."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Del terebol, tereverebol,\ncara, caracol, caracol,\npuedo ponerme,\npuedo ponerme,\nque el galán que me ronda\npesetas tiene."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Del terebol, tereverebol,\ncara, caracol, caracol,\npesetas tiene.\nPues si tiene pesetas,\nque las enseñe."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Del terebol, tereverebol,\ncara, caracol, caracol,\nque las enseñe,\nque las enseñe,\ny te compre un vestido\nde seda verde."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Del terebol, tereverebol,\ncara, caracol, caracol,\nde seda verde,\nde seda verde.\nY después de comprarlo\nmeterle fuego."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Del terebol, tereverebol,\ncara, caracol, caracol,\nmeterle fuego,\nmeterle fuego,\ny verás cómo arde\nel vestido nuevo.\nDel terebol, tereverebol,\ncara, caracol, caracol,\nvestido nuevo,\nvestido nuevo."
+        }
+      ]
+    },
+    {
+      "id": "dime-nino-de-quien-eres",
+      "numero": 12,
+      "titulo": "Dime, Niño, ¿de quién eres?",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Dime, Niño, ¿de quién eres,\ntodo vestidito de blanco?\nSoy de la Virgen María\ny del Espíritu Santo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Resuenen con alegría\nlos cánticos de mi tierra\ny viva el Niño de Dios\nque nació en la Nochebuena."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Dime, Niño, ¿de quién eres\ny si te llamas Jesús?\nSoy amor en el pesebre\ny sufrimiento en la cruz."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Resuenen con alegría\nlos cánticos de mi tierra\ny viva el Niño de Dios\nque nació en la Nochebuena."
+        }
+      ]
+    },
+    {
+      "id": "el-ayayay",
+      "numero": 13,
+      "titulo": "El ayayay",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Ayayay, mi amor sea agraciado,\nayayay, mi amor es el cordero,\nayayay, cantaremos la gloria,\nayayay, pastorcillos del cielo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen se está lavando\nsus blancas piernas en el río\ny los ángeles le cantan\nal Niño recién nacido."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ayayay, mi amor sea agraciado,\nayayay, mi amor es el cordero,\nayayay, cantaremos la gloria,\nayayay, pastorcillos del cielo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen está cosiendo\nla ropita de Manuel\ny el Niño está sonriendo\njugando con San José."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ayayay, mi amor sea agraciado,\nayayay, mi amor es el cordero,\nayayay, cantaremos la gloria,\nayayay, pastorcillos del cielo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "San José hace las tortas\ny la Virgen los pestiños\ny un ángel canta la nana\npara que se duerma el Niño."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ayayay, mi amor sea agraciado,\nayayay, mi amor es el cordero,\nayayay, cantaremos la gloria,\nayayay, pastorcillos del cielo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhay estrellas, sol y luna,\nla Virgen y San José\ny el Niño que está en la cuna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ayayay, mi amor sea agraciado,\nayayay, mi amor es el cordero,\nayayay, cantaremos la gloria,\nayayay, pastorcillos del cielo."
+        }
+      ]
+    },
+    {
+      "id": "el-cura-no-va-a-la-iglesia",
+      "numero": 14,
+      "titulo": "El cura no va a la iglesia",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "El cura no va a la iglesia,\ndice la niña: ¿por qué?\nPorque no tiene zapatos.\nZapatos yo le daré."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Los zapatos gurripatos\ncon su hebilla y su tacón.\nOra pro nobis, Kyrie eleison,\nSanta María, Madre de Dios."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El cura no va a la iglesia,\ndice la niña: ¿por qué?\nPorque no tiene sotana.\nSotana yo le daré."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La sotana larga y llana,\nlos zapatos gurripatos\ncon su hebilla y su tacón.\nOra pro nobis, Kyrie eleison,\nSanta María, Madre de Dios."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El cura no va a la iglesia,\ndice la niña: ¿por qué?\nPorque no tiene camisa.\nCamisa yo le daré."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La camisa larga y lisa,\nla sotana larga y llana,\nlos zapatos gurripatos\ncon su hebilla y su tacón.\nOra pro nobis, Kyrie eleison,\nSanta María, Madre de Dios."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El cura no va a la iglesia,\ndice la niña: ¿por qué?\nPorque no tiene bonete.\nBonete yo le daré."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El bonete saca y mete,\nla camisa larga y lisa,\nla sotana larga y llana,\nlos zapatos gurripatos\ncon su hebilla y su tacón.\nOra pro nobis, Kyrie eleison,\nSanta María, Madre de Dios."
+        }
+      ]
+    },
+    {
+      "id": "el-salga-usted",
+      "numero": 15,
+      "titulo": "El salga usted",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Y que salga usted, que lo quiero ver\nbailar, saltar y brincar\ny andar por los aires,\ncon lo bien que baila mi niño,\ndéjalo solo, solo que baile."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Este no es mi niño,\nmi niño es el Castora,\nel Castora, el Castora,\nque tiene la cara\ncomo una cacerola,\ncacerola, cacerola…"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Y que salga usted, que lo quiero ver\nbailar, saltar y brincar\ny andar por los aires,\ncon lo bien que baila mi niño,\ndéjalo solo, solo que baile."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Esta no es mi niña,\nmi niña es la Trompeta,\nla Trompeta, la Trompeta,\nque tiene la cara\ncomo una bicicleta,\nbicicleta, bicicleta…"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Y que salga usted, que lo quiero ver\nbailar, saltar y brincar\ny andar por los aires,\ncon lo bien que baila mi niño,\ndéjalo solo, solo que baile."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Este no es mi niño,\nmi niño es el Tomate,\nel Tomate, el Tomate,\nque tiene la cara\ncomo un escaparate,\nescaparate, escaparate…"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Y que salga usted, que lo quiero ver\nbailar, saltar y brincar\ny andar por los aires,\ncon lo bien que baila mi niño,\ndéjalo solo, solo que baile."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Esta no es mi niña,\nmi niña es la Serrana,\nla Serrana, la Serrana,\nque tiene la cara\ncomo una palangana,\npalangana, palangana…"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Y que salga usted, que lo quiero ver\nbailar, saltar y brincar\ny andar por los aires,\ncon lo bien que baila mi niño,\ndéjalo solo, solo que baile."
+        }
+      ]
+    },
+    {
+      "id": "el-tarantan",
+      "numero": 16,
+      "titulo": "El tarantán",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Tarantán, cuando daba la una,\npor ver al Niño en la cuna\ny al Niño recién nacido,\nque nació en la Nochebuena\nen Belén, en un portal."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Chin, tarantán, cuando daba la una,\nque chin, tarantán, cuando daban las dos,\nchin, tarantán, cuando daban las tres,\nla Virgen María y el Niño Manuel."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Los pastores que supieron\nque el Niño Dios estaba en cueros (bis)\nhubo pastor que esquiló\ncuatro, cinco o seis corderos. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Tarantán, cuando daban las dos,\npor ver al Niño de Dios\ny al Niño recién…"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Los pastores que supieron\nque el Niño quería leche (bis)\nhubo pastor que ordeñó\nlas cabritas veinte veces. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Tarantán, cuando daban las tres,\npor ver al Niño Manuel\ny al Niño recién…"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Los pastores que supieron\nque el Niño quería fiesta (bis)\nhubo pastor que rompió\ndiez pares de panderetas. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Tarantán, cuando daba la una,\npor ver al Niño en la cuna\ny al Niño recién…"
+        }
+      ]
+    },
+    {
+      "id": "entre-en-el-jardin-de-venus",
+      "numero": 17,
+      "titulo": "Entré en el jardín de Venus",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Entré en el jardín de Venus,\ncinco capullos corté,\nfueron mis cinco sentidos\nque yo puse en tu querer."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ábreme la puerta,\nciérrame el postigo,\néchame el pañuelo,\nque yo vengo herido.\nPues si vienes herido,\nvete al hospital,\nque allí están las monjas\nde la caridad,\nque curan de balde\ny no llevan nada."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De los cinco te doy uno\ny yo me quedo con cuatro\npor haberte conocido\ny haberte querido tanto."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ábreme la puerta,\nciérrame el postigo,\néchame el pañuelo,\nque yo vengo herido.\nPues si vienes herido,\nvete al hospital,\nque allí están las monjas\nde la caridad,\nque curan de balde\ny no llevan nada."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De los cuatro te doy uno\ny yo me quedo con tres\npor haberte conocido\ny haberte querido bien."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ábreme la puerta,\nciérrame el postigo,\néchame el pañuelo,\nque yo vengo herido.\nPues si vienes herido,\nvete al hospital,\nque allí están las monjas\nde la caridad,\nque curan de balde\ny no llevan nada."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De los tres te doy uno\ny yo me quedo con dos\npor haberte conocido,\nniña de mi corazón."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ábreme la puerta,\nciérrame el postigo,\néchame el pañuelo,\nque yo vengo herido.\nPues si vienes herido,\nvete al hospital,\nque allí están las monjas\nde la caridad,\nque curan de balde\ny no llevan nada."
+        },
+        {
+          "tipo": "verso",
+          "texto": "De los dos te doy uno\ny yo me quedo con otro\npor haberte conocido\ny haberme querido poco."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ábreme la puerta,\nciérrame el postigo,\néchame el pañuelo,\nque yo vengo herido.\nPues si vienes herido,\nvete al hospital,\nque allí están las monjas\nde la caridad,\nque curan de balde\ny no llevan nada."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El último que me queda\nte lo doy de mala gana\npor haberte conocido\nun lunes por la mañana."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ábreme la puerta,\nciérrame el postigo,\néchame el pañuelo,\nque yo vengo herido.\nPues si vienes herido,\nvete al hospital,\nque allí están las monjas\nde la caridad,\nque curan de balde\ny no llevan nada."
+        }
+      ]
+    },
+    {
+      "id": "entre-por-la-sacristia",
+      "numero": 18,
+      "titulo": "Entré por la sacristía",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Entré por la sacristía,\nsalí por el campanario\na darle los buenos días\na la Virgen del Rosario."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "La calle que yo rondé, rondaré,\nsi tú la quieres rondar, rondará,\npero de amores, señores,\nni hablar, ni hablar y ni hablar,\nni hablar y ni hablar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Entré por la sacristía,\nsalí por la puerta azul\na darle los buenos días\nal Corazón de Jesús."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "La calle que yo rondé, rondaré,\nsi tú la quieres rondar, rondará,\npero de amores, señores,\nni hablar, ni hablar y ni hablar,\nni hablar y ni hablar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Entré por la sacristía,\nsalí por la puerta falsa\na darle los buenos días\na la Virgen de la Esperanza."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "La calle que yo rondé, rondaré,\nsi tú la quieres rondar, rondará,\npero de amores, señores,\nni hablar, ni hablar y ni hablar,\nni hablar y ni hablar."
+        }
+      ]
+    },
+    {
+      "id": "envidia-tiene-la-fuente-del-color",
+      "numero": 19,
+      "titulo": "Envidia tiene la fuente del color",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Envidia tiene la fuente\ndel color de su carita divina,\nde su carita divina,\ny estoy yo viendo\nen la frente de mi Dios\nuna corona de espinas,\n¡qué dolor, qué dolor!,\nuna corona de espinas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La noche de Nochebuena\nponeos todos a cantar, (bis)\nque esa carita morena\nsonríe por no llorar. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Envidia tiene la fuente\ndel color de su carita divina,\nde su carita divina,\ny estoy yo viendo\nen la frente de mi Dios\nuna corona de espinas,\n¡qué dolor, qué dolor!,\nuna corona de espinas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Pastores de la laguna,\nponeos todos a llorar, (bis)\nque el Niño que está en la cuna\nen una cruz morirá. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Envidia tiene la fuente\ndel color de su carita divina,\nde su carita divina,\ny estoy yo viendo\nen la frente de mi Dios\nuna corona de espinas,\n¡qué dolor, qué dolor!,\nuna corona de espinas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "María, dale cobijo\ny cúbrelo con tu manto, (bis)\npara que no vea tu hijo\nla tarde de Viernes Santo. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Envidia tiene la fuente\ndel color de su carita divina,\nde su carita divina,\ny estoy yo viendo\nen la frente de mi Dios\nuna corona de espinas,\n¡qué dolor, qué dolor!,\nuna corona de espinas."
+        }
+      ]
+    },
+    {
+      "id": "esta-noche-es-nochebuena",
+      "numero": 20,
+      "titulo": "Esta noche es Nochebuena",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Esta noche es Nochebuena\ny no es noche de dormir,\nque está la Virgen de parto\ny a las doce ha de parir."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Esta noche es Nochebuena\ny mañana Navidad;\nsaca la bota, María,\nque me voy a emborrachar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Nochebuena se viene,\nla Nochebuena se va,\ny nosotros nos iremos\ny no volveremos más."
+        }
+      ]
+    },
+    {
+      "id": "estando-senor-don-gato",
+      "numero": 21,
+      "titulo": "Estando señor don Gato",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Estando un señor don Gato\nsentadito en su tejado,\nmarañañau, miau, miau,\nsentadito en su tejado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Ha recibido una carta\nque si quiere ser casado,\nmarañañau, miau, miau,\nque si quiere ser casado,"
+        },
+        {
+          "tipo": "verso",
+          "texto": "con una gata morisca\nque andaba por los tejados,\nmarañañau, miau, miau,\nque andaba por los tejados."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El gato, por ver a la gata,\nse ha caído del tejado,\nmarañañau, miau, miau,\nse ha caído del tejado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Se ha roto siete costillas,\nel espinazo y el rabo,\nmarañañau, miau, miau,\nel espinazo y el rabo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Se lo llevan a enterrar\na la plaza del pescado,\nmarañañau, miau, miau,\na la plaza del pescado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al olor de las sardinas\nel gato ha resucitado,\nmarañañau, miau, miau,\nel gato ha resucitado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por eso dice la gente:\nsiete vidas tiene un gato,\nmarañañau, miau, miau,\nsiete vidas tiene un gato."
+        }
+      ]
+    },
+    {
+      "id": "estando-un-curita",
+      "numero": 22,
+      "titulo": "Estando un curita",
+      "estrofas": [
+        {
+          "tipo": "indicacion",
+          "texto": "Al cantar, el primer verso de cada pareja se dice dos veces y el segundo, tres: «Estando un curita, estando un curita, malito en la cama, malito en la cama, malito en la cama…»."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Estando un curita\nmalito en la cama,\na la medianoche\nllama a la criada."
+        },
+        {
+          "tipo": "verso",
+          "texto": "—¿Qué quiere, curita,\nque tanto me llama?\n—Quiero chocolate\ny no tengo agua."
+        },
+        {
+          "tipo": "verso",
+          "texto": "—El pozo es muy hondo,\nla soga no alcanza.\n—Toma este pedazo\ny añádele una cuarta."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Estando en el pozo\nle picó una araña,\nle picó con gusto,\nle picó con ganas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y a los siete meses\nla barriga hinchada,\ny a los nueve meses\nparió la criada."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y parió un curita\ncon capa y sotana.\nY el cura le dice:\n—Le pondremos un ama."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y ella le contesta:\n—No me da la gana,\nque tengo dos tetas\ncomo dos tinajas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y al año siguiente\ntambién parió el ama,\ny parió un curita\ncon capa y sotana."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la fuente la letra está escrita entera, con todas las repeticiones; aquí se ha abreviado y se explica la repetición en la indicación. «Mujondo» se ha escrito «muy hondo»."
+        }
+      ]
+    },
+    {
+      "id": "fiesta-de-nochebuena-en-jerez",
+      "numero": 23,
+      "titulo": "Fiesta de Nochebuena en Jerez",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Esta noche es Nochebuena\ny no es noche de dormir,\nporque ha nacido Manuel,\nmás bonito que un jazmín. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Madroños al Niño\nno le demos más,\nque con los madroños\nse puede emborrachar. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Esta noche nace el Niño,\nes mentira que no nace,\neso es una ceremonia\nque todos los años le hacen. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Venid, venid, pastores, venid,\nvenid y adorad al Rey de los Cielos,\nque ha nacido ya. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "En un portalito oscuro,\nllenito de telaraña,\nestá la Virgen María\ny el Niño de sus entrañas."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Y al bolo, bolo,\nverás cómo suenan\nlas campanillitas\nde la Nochebuena."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhay un cochino colgado;\nel que quiera carne fresca\nvaya y le tire un bocado."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "La mula le gruñe,\nel buey le bajea\ny el Niño de Dios\ndormido se queda."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Es un popurrí: cada copla lleva su propio estribillo. En la fuente pone «verá como suena que las campanillita»; se ha transcrito «verás cómo suenan las campanillitas». «Bajea» se ha dejado como en la fuente. Revisar."
+        }
+      ]
+    },
+    {
+      "id": "hacia-belen-va-una-burra",
+      "numero": 24,
+      "titulo": "Hacia Belén va una burra",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Hacia Belén va una burra, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\ncargada de chocolate.\nLleva su chocolatera, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nsu molinillo y su anafre."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "María, María,\nven acá corriendo,\nque el chocolatillo\nse lo están comiendo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nhan entrado los ratones,\ny al bendito San José, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nle han roído los calzones."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "María, María,\nven acá corriendo,\nque el chocolatillo\nse lo están comiendo."
+        }
+      ]
+    },
+    {
+      "id": "iban-caminando",
+      "numero": 25,
+      "titulo": "Iban caminando",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Iban caminando\nen conversación,\nen palabras santas\ndel Niño de Dios,\nque José y María\nvan hacia el portal."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Antes de las doce\nllegar a Belén,\na Belén, Belén,\nllegar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Iban caminando\ny se han encontrado\na unos pastorcitos\ny les han preguntado\nsi para Belén\nhay mucho que andar."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Antes de las doce\nllegar a Belén,\na Belén, Belén,\nllegar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Iban caminando\ny se han encontrado\nunos portalitos\nmuy desamparados;\nhicieron un acuerdo\npara descansar."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Antes de las doce\nllegar a Belén,\na Belén, Belén,\nllegar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Acuéstate, esposo,\nque vendrás cansado,\nque por mí no tengas\npena ni cuidado,\nque si algo pasara\nyo te he de llamar."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Antes de las doce\nllegar a Belén,\na Belén, Belén,\nllegar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Levanta, esposo,\nque el Niño ha nacido\nhermoso y glorioso\ny resplandecido.\n¡Cómo Rey del Cielo\nlo van a adorar!"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Antes de las doce\nllegar a Belén,\na Belén, Belén,\nllegar."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la fuente: «Antes de la doce llegá a Belén» (transcrito «Antes de las doce llegar a Belén») y «la han preguntao» (transcrito «les han preguntado»). Revisar."
+        }
+      ]
+    },
+    {
+      "id": "la-alameda",
+      "numero": 26,
+      "titulo": "La Alameda",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Estándome paseando\nun día por la alameda,\nque ya por aquí, que ya por allá,\nun día por la alameda."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Me encontré con dos muchachas,\nno me parecieron feas,\nque ya por aquí, que ya por allá,\nno me parecieron feas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Yo las convidé a garbanzos,\ndicen que no tienen muelas,\nque ya por aquí, que ya por allá,\ndicen que no tienen muelas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Yo las convidé a pan blanco,\ndicen que blancas son ellas,\nque ya por aquí, que ya por allá,\ndicen que blancas son ellas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Yo las convidé a turrón,\neso sí querían ellas,\nque ya por aquí, que ya por allá,\neso sí querían ellas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Una cogió cuatro libras,\notra cuatro y media,\nque ya por aquí, que ya por allá,\notra cuatro y media."
+        },
+        {
+          "tipo": "verso",
+          "texto": "A la vuelta de la esquina\nestá la casa de ellas,\nque ya por aquí, que ya por allá,\nestá la casa de ellas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Ellas se metieron dentro\ny a mí me dejaron fuera,\nque ya por aquí, que ya por allá,\ny a mí me dejaron fuera."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por debajo de la puerta\nme metieron una esquela,\nque ya por aquí, que ya por allá,\nme metieron una esquela."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el primer renglón dice:\nvaya tonto a la alameda,\nque ya por aquí, que ya por allá,\nvaya tonto a la alameda."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Eso le pasa a los hombres\npor fiarse de mozuelas,\nque ya por aquí, que ya por allá,\npor fiarse de mozuelas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y eso me ha pasado a mí\npor yo fiarme de ellas,\nque ya por aquí, que ya por allá,\npor yo fiarme de ellas."
+        }
+      ]
+    },
+    {
+      "id": "la-micaela",
+      "numero": 27,
+      "titulo": "La Micaela",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Estando la Micaela\nsentadita en su balcón\nle ha dado una fatiga\ny llamaron al doctor."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que dale, que toma,\nque azúcar y canela,\nque no hay quien le dé\ncon el mal a la Micaela."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le puso el doctor\nla mano en la frente\ny dijo Micaela:\n—Ay, doctor, que estoy caliente."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que dale, que toma,\nque azúcar y canela,\nque no hay quien le dé\ncon el mal a la Micaela."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le puso el doctor\nla mano en la boca\ny dijo Micaela:\n—Ay, doctor, que me vuelvo loca."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que dale, que toma,\nque azúcar y canela,\nque no hay quien le dé\ncon el mal a la Micaela."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le puso el doctor\nla mano en el pecho\ny dijo Micaela:\n—Por ahí se va derecho."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que dale, que toma,\nque azúcar y canela,\nque no hay quien le dé\ncon el mal a la Micaela."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le puso el doctor\nla mano en el ombligo\ny dijo Micaela:\n—Por ahí me voy contigo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que dale, que toma,\nque azúcar y canela,\nque no hay quien le dé\ncon el mal a la Micaela."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le puso el doctor\nla mano en la rodilla\ny dijo Micaela:\n—Ay, doctor, que me hace cosquillas."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que dale, que toma,\nque azúcar y canela,\nque no hay quien le dé\ncon el mal a la Micaela."
+        }
+      ]
+    },
+    {
+      "id": "levanta-la-hoja-y-coge-la-flor",
+      "numero": 28,
+      "titulo": "Levanta la hoja y coge la flor",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Levanta la hoja\ny coge la flor,\nMaría se llama\nla Madre de Dios.\nAquí te la traigo\ny en el delantal\nun conejo vivo\nya medio pelado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Cuando aquel Niño lloraba,\nmás hermoso parecía;\nlas lágrimas de sus ojos\nen perlas se convertían."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Levanta la hoja\ny coge la flor,\nMaría se llama\nla Madre de Dios.\nAquí te la traigo\ny en el delantal\nun conejo vivo\nya medio pelado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen está cosiendo\nlas ropitas de la cuna,\nlos pañales los tejía\ncon rayos de clara luna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Levanta la hoja\ny coge la flor,\nMaría se llama\nla Madre de Dios.\nAquí te la traigo\ny en el delantal\nun conejo vivo\nya medio pelado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen le daba el pecho\ny el Niño se sonreía,\ny al bueno de San José\nla baba se le caía."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Levanta la hoja\ny coge la flor,\nMaría se llama\nla Madre de Dios.\nAquí te la traigo\ny en el delantal\nun conejo vivo\nya medio pelado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Golondrina, golondrina,\n¿adónde has puesto tu nido?\nEn el portal de Belén,\njunto a ese rosal florido."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Levanta la hoja\ny coge la flor,\nMaría se llama\nla Madre de Dios.\nAquí te la traigo\ny en el delantal\nun conejo vivo\nya medio pelado."
+        }
+      ]
+    },
+    {
+      "id": "los-caminos-se-hicieron",
+      "numero": 29,
+      "titulo": "Los caminos se hicieron",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Los caminos se hicieron\ncon agua, viento y frío;\ncaminaba un anciano\nmuy triste y afligido."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Gloria!,\na su bendita madre Victoria,\n¡gloria al recién nacido,\ngloria!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Llegaron a un mesón\npara pedir posada,\ny el mesonero ingrato\niba y se la negaba."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Gloria!,\na su bendita madre Victoria,\n¡gloria al recién nacido,\ngloria!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Yo no doy posada,\nyo no doy posada,\na las dos de la noche,\na mujer embarazada."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Gloria!,\na su bendita madre Victoria,\n¡gloria al recién nacido,\ngloria!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Si tú traes dinero,\ntoda la casa es tuya,\npero si no lo traes,\nno hay posada ninguna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Gloria!,\na su bendita madre Victoria,\n¡gloria al recién nacido,\ngloria!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen, al oír eso,\nse cayó desmayada,\ny San José le dice:\n—Levanta, esposa amada."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Gloria!,\na su bendita madre Victoria,\n¡gloria al recién nacido,\ngloria!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y desde allí se fueron\na un portal recogidos,\ny entre el buey y la mula\nnació el Verbo Divino."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Gloria!,\na su bendita madre Victoria,\n¡gloria al recién nacido,\ngloria!"
+        },
+        {
+          "tipo": "verso",
+          "texto": "La mula le gruñe\ny el buey le bajea,\ny el Niño Dios chiquito\ndormidito se queda."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "¡Gloria!,\na su bendita madre Victoria,\n¡gloria al recién nacido,\ngloria!"
+        }
+      ]
+    },
+    {
+      "id": "los-peces-en-el-rio",
+      "numero": 30,
+      "titulo": "Los peces en el río",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver al Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen está lavando\ny tendiendo en el romero,\nlos pajaritos cantando\ny el romero floreciendo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver al Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen se está peinando\nentre cortina y cortina,\nlos cabellos son de oro\ny el peine de plata fina."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver al Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."
+        }
+      ]
+    },
+    {
+      "id": "los-peregrinos",
+      "numero": 31,
+      "titulo": "Los peregrinos",
+      "estrofas": [
+        {
+          "tipo": "indicacion",
+          "texto": "Al cantar se repiten todos los versos."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Hacia Roma caminan\ndos peregrinos,\na que los case el Papa,\nporque son primos."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Sombrerito de hule\nlleva el mozuelo,\ny la peregrinita,\nde terciopelo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al pasar el arroyo\nde la Victoria,\ntropezó la madrina,\ncayó la novia."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El padrino se ríe\ny el novio llora\nal ver que se ha caído\nla pobre novia."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Llegaron a palacio,\nsuben arriba,\ny en la sala de en medio\nlos examinan."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le ha preguntado el Papa\npor la doctrina;\ndice que no la sabe\nla peregrina."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le ha preguntado el Papa\ncómo se llaman;\nél le dice que Pedro\ny ella que Ana."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le ha preguntado el Papa\nla edad que tienen;\nella dice que quince\ny él diecisiete."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le ha preguntado el Papa\nde dónde llegan;\nella dice de Cabra\ny él de Lucena."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Le ha preguntado el Papa\nque si han pecado;\nal pasar el arroyo\nle di la mano."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y la peregrinita,\nque es vergonzosa,\nse le ha puesto la cara\ncolor de rosa."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Andaba el Padre Santo\nde silla en silla\npor cogerle la mano\na la peregrina."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El novio, que está enfrente\ny la está viendo,\nde los celos del Papa\nse está muriendo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Peregrinita hermosa,\nvámonos de aquí,\nque por lo que yo veo\nme quedo sin ti."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Las campanas de Roma\nya repicaron,\nporque los peregrinos\nya se han casado."
+        }
+      ]
+    },
+    {
+      "id": "los-quintos",
+      "numero": 32,
+      "titulo": "Los quintos",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Ya se van los quintos, madre,\nya se llevan a mi Pepe,\nya no tengo quien me traiga\nhorquillas para mi rodete."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que a los soldaditos\nse los llevan ya\nal campo del moro\npara pelear.\nLa plaza de Cádiz\nla van a adornar\ncon cintas de seda, ¡oh!,\ny tiras bordadas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Las madres son las que lloran\ny la novia no lo siente,\nse junta con cuatro zagales\ny con ellos se divierte."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que a los soldaditos\nse los llevan ya\nal campo del moro\npara pelear.\nLa plaza de Cádiz\nla van a adornar\ncon cintas de seda, ¡oh!,\ny tiras bordadas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Ya se van los quintos, madre,\nya se van los de Jerez,\nse llevan los buenos mozos\ndel barrio de San Miguel."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que a los soldaditos\nse los llevan ya\nal campo del moro\npara pelear.\nLa plaza de Cádiz\nla van a adornar\ncon cintas de seda, ¡oh!,\ny tiras bordadas."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Ya se van los quintos, madre,\nya se van los buenos mozos\ny se quedan las mocitas\ncon los viejos más graciosos."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Que a los soldaditos\nse los llevan ya\nal campo del moro\npara pelear.\nLa plaza de Cádiz\nla van a adornar\ncon cintas de seda, ¡oh!,\ny tiras bordadas."
+        }
+      ]
+    },
+    {
+      "id": "madre-en-la-puerta-hay-un-nino",
+      "numero": 33,
+      "titulo": "Madre, en la puerta hay un niño",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Madre, en la puerta hay un Niño\nmás hermoso que el sol bello;\nparece que tiene frío,\nporque viene medio en cueros."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Pues dile que entre,\nse calentará,\nporque en esta tierra\nya no hay caridad. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Entró el Niño y se sentó,\nhizo que se calentara;\nle pregunta la patrona\nde qué tierra, de qué patria."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Mi Madre, del Cielo,\nmi Padre también;\nyo bajé a la tierra\npara padecer. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Niño, si tú quieres cenar,\nse te dará al contado,\ny te quedarás en casa\ncomo hijo estimado."
+        },
+        {
+          "tipo": "verso",
+          "texto": "El Niño responde:\n—Eso no, señora,\nque tengo una Madre\nque en el Cielo le adoran. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Estando el Niño cenando,\nlas lágrimas se le caen.\n—Dime, Niño, ¿por qué lloras?\n—Porque he perdido a mi Madre."
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Si usted me dijera\ndónde la encontrara,\nde rodillas fuera\nhasta que la encontrara."
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Hazle la cama a este Niño\ny la alcoba con primor.\n—No la haga usted, señora,\nque mi cama es un rincón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Mi cama es el suelo\ndesde que nací,\ny hasta que me muera\nha de ser así. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al otro día siguiente\nel Niño se levantó\ny le dijo a la patrona\nque se quedara con Dios,"
+        },
+        {
+          "tipo": "verso",
+          "texto": "que él se iba al templo,\nque aquella era su casa,\ndonde iremos todos\na darle las gracias. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al otro día siguiente\nel Niño estaba en la puerta\ncon un saquito de trigo\ny en la mano una moneda,"
+        },
+        {
+          "tipo": "verso",
+          "texto": "y dijo: —Señora,\naquí está la paga\nde lo que hizo anoche\npor la madrugada. (bis)"
+        }
+      ]
+    },
+    {
+      "id": "madronos-al-nino",
+      "numero": 34,
+      "titulo": "Madroños al Niño",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "La Virgen, como es gitana,\na los gitanos camela;\nSan José, como es gachón,\nse rebela, se rebela."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "La Virgen lavaba,\nSan José tendía,\nla Virgen lavaba,\nSan José tendía,\ny el Niño de Dios,\nay, curri, curri, curri,\nagua le traía,\nagua le traía,\nagua le traía.\nMadroños al Niño\nno le demos más,\nque con los madroños\nse puede emborrachar.\nQue sí, que no,\nMaría se llama la Madre de Dios."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen vendió la mula\nporque le daba coraje;\nSan José, como es gachón,\natrincó su correaje."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "La Virgen lavaba,\nSan José tendía,\nla Virgen lavaba,\nSan José tendía,\ny el Niño de Dios,\nay, curri, curri, curri,\nagua le traía,\nagua le traía,\nagua le traía.\nMadroños al Niño\nno le demos más,\nque con los madroños\nse puede emborrachar.\nQue sí, que no,\nMaría se llama la Madre de Dios."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Los gitanos son bronce\ny los payos de hojalata,\ny el chaval del portal,\nmejor que el oro y la plata."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "La Virgen lavaba,\nSan José tendía,\nla Virgen lavaba,\nSan José tendía,\ny el Niño de Dios,\nay, curri, curri, curri,\nagua le traía,\nagua le traía,\nagua le traía.\nMadroños al Niño\nno le demos más,\nque con los madroños\nse puede emborrachar.\nQue sí, que no,\nMaría se llama la Madre de Dios."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen estaba guisando\ny mirando por la ventana,\nmientras que el Niño cantaba\ncomo el coro de esta casa."
+        }
+      ]
+    },
+    {
+      "id": "mi-carbonero",
+      "numero": 35,
+      "titulo": "Mi carbonero",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Ay, madre, mi carbonero\nno vino ayer,\ny lo estuve esperando\ny hasta las tres."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Mire usted, madre,\nmi carbonero\nno tiene cuenta\ncon los dineros.\n¡Carbón!, carbón de caña,\ncarbón.\n¡Carbonero!, carbonero\nno quiero yo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Madre, mi carbonero\nno vino anoche,\ny lo estuve esperando\ny hasta las doce."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Mire usted, madre,\nmi carbonero\nno tiene cuenta\ncon los dineros.\n¡Carbón!, carbón de caña,\ncarbón.\n¡Carbonero!, carbonero\nno quiero yo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Ay, madre, mi carbonero\nvende picón\nhecho con buen sarmiento\nde buen olor."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Mire usted, madre,\nmi carbonero\nno tiene cuenta\ncon los dineros.\n¡Carbón!, carbón de caña,\ncarbón.\n¡Carbonero!, carbonero\nno quiero yo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Madre, mi carbonero\ntiene una huerta\nllena de coliflores\ny hasta la puerta."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Mire usted, madre,\nmi carbonero\nno tiene cuenta\ncon los dineros.\n¡Carbón!, carbón de caña,\ncarbón.\n¡Carbonero!, carbonero\nno quiero yo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Madre, mi carbonero\ntiene un perrito\nlleno de cascabeles\ny hasta el jopito."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Mire usted, madre,\nmi carbonero\nno tiene cuenta\ncon los dineros.\n¡Carbón!, carbón de caña,\ncarbón.\n¡Carbonero!, carbonero\nno quiero yo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Ay, madre, mi carbonero,\ncuando se lava,\nse le ven los lunares\ny las pestañas."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Mire usted, madre,\nmi carbonero\nno tiene cuenta\ncon los dineros.\n¡Carbón!, carbón de caña,\ncarbón.\n¡Carbonero!, carbonero\nno quiero yo."
+        }
+      ]
+    },
+    {
+      "id": "nino-chiquetito",
+      "numero": 36,
+      "titulo": "Niño chiquetito",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Todo el mundo le lleva al Niño,\nyo no tengo qué llevar, qué llevar;\nle llevaré un cantecito\npara que deje de llorar, de llorar."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Niño chiquetito,\ncara de clavel,\nque por este tiempo\nquisiste nacer.\nNiño chiquetito,\nqué bonito es,\nsu madre María,\nsu padre José."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Cuando salí cantando\ndejó el Niño de llorar, de llorar;\nsu madre salió bailando,\nsu padre haciendo el compás, el compás."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Niño chiquetito,\ncara de clavel,\nque por este tiempo\nquisiste nacer.\nNiño chiquetito,\nqué bonito es,\nsu madre María,\nsu padre José."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Como la noche es tan fría,\nha llegado hasta Belén, a Belén,\ny el Niño tenía frío,\nmi manta yo le dejé, le dejé."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Niño chiquetito,\ncara de clavel,\nque por este tiempo\nquisiste nacer.\nNiño chiquetito,\nqué bonito es,\nsu madre María,\nsu padre José."
+        },
+        {
+          "tipo": "verso",
+          "texto": "María estaba lavando\nlos pañales de Manuel, de Manuel,\ny los lavó en el arroyo\ny los tendió en el laurel, el laurel."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Niño chiquetito,\ncara de clavel,\nque por este tiempo\nquisiste nacer.\nNiño chiquetito,\nqué bonito es,\nsu madre María,\nsu padre José."
+        }
+      ]
+    },
+    {
+      "id": "pasear-por-tu-calle",
+      "numero": 37,
+      "titulo": "Pasear por tu calle",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Para pasear tu calle\nno necesito cuchillo,\nque ese novio que tú tienes\nme lo meto en el bolsillo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Con el leru, leru, leru,\ncon el leru, leru, la,\najai, cómo te quiero\ny qué mal pago me das."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Más vale en tu boca un beso\nque en la calle tropezar,\nque en la calle tropezar\ncon la joroba de un viejo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Con el leru, leru, leru,\ncon el leru, leru, la,\najai, cómo te quiero\ny qué mal pago me das."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Para pasear tu calle\nno necesito escopeta,\nque ese novio que tú tienes\nme lo meto en la bragueta."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Con el leru, leru, leru,\ncon el leru, leru, la,\najai, cómo te quiero\ny qué mal pago me das."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Para pasear tu calle\nno necesito navaja,\nese novio que tú tienes\nme lo meto yo en la faja."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Con el leru, leru, leru,\ncon el leru, leru, la,\najai, cómo te quiero\ny qué mal pago me das."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Para pasear tu calle\nyo no necesito nada,\na mano limpia a tu novio\nlo mando para el hospital."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Con el leru, leru, leru,\ncon el leru, leru, la,\najai, cómo te quiero\ny qué mal pago me das."
+        }
+      ]
+    },
+    {
+      "id": "pastores-venid",
+      "numero": 38,
+      "titulo": "Pastores venid",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "San José al Niño Jesús\nun beso le dio en la cara,\ny el Niño Jesús le dijo:\n—Que me pinchas con las barbas."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pastores, venid,\npastores, llegad\na adorar al Niño,\na adorar al Niño,\nque ha nacido ya."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Oiga usted, señor José,\nno le arrime usted la cara,\nque se va a asustar el Niño\ncon esas barbas tan largas."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pastores, venid,\npastores, llegad\na adorar al Niño,\na adorar al Niño,\nque ha nacido ya."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhay estrella, sol y luna,\nla Virgen y San José\ny el Niño que está en la cuna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pastores, venid,\npastores, llegad\na adorar al Niño,\na adorar al Niño,\nque ha nacido ya."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhacen lumbre los pastores\npara calentar al Niño\nque ha nacido entre las flores."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pastores, venid,\npastores, llegad\na adorar al Niño,\na adorar al Niño,\nque ha nacido ya."
+        },
+        {
+          "tipo": "verso",
+          "texto": "San José era carpintero\ny la Virgen lavandera,\ny el Niño bajó del Cielo\nen una noche lunera."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pastores, venid,\npastores, llegad\na adorar al Niño,\na adorar al Niño,\nque ha nacido ya."
+        }
+      ]
+    },
+    {
+      "id": "si-el-rio-de-cartuja",
+      "numero": 39,
+      "titulo": "Si el río de Cartuja",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Si el río de Cartuja, güi, güi, güi,\nfuera de vino, rengüe, rengüe, rengüe,\nfuera de vino, litón, litón, litón,\ncuántos borrachos hubiera, güi, güi, güi,\npor el camino, rengüe, rengüe, rengüe,\npor el camino, litón, litón, litón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por el mismo camino, güi, güi, güi,\nvan doce frailes, rengüe, rengüe, rengüe,\nvan doce frailes, litón, litón, litón,\ncon las alforjas a cuestas, güi, güi, güi,\na cuál más grande, rengüe, rengüe, rengüe,\na cuál más grande, litón, litón, litón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por el mismo camino, güi, güi, güi,\nvan doce monjas, rengüe, rengüe, rengüe,\nvan doce monjas, litón, litón, litón,\nen busca de los frailes, güi, güi, güi,\nde las alforjas, rengüe, rengüe, rengüe,\nde las alforjas, litón, litón, litón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por el mismo camino, güi, güi, güi,\nvan dos comadres, rengüe, rengüe, rengüe,\nvan dos comadres, litón, litón, litón,\ncon el abaniquillo, güi, güi, güi,\ndale que dale, rengüe, rengüe, rengüe,\ndale que dale, litón, litón, litón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por el mismo camino, güi, güi, güi,\nvan dos gallinas, rengüe, rengüe, rengüe,\nvan dos gallinas, litón, litón, litón,\ncon el huevo en el culo, güi, güi, güi,\nlas muy cochinas, rengüe, rengüe, rengüe,\nlas muy cochinas, litón, litón, litón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por el mismo camino, güi, güi, güi,\nvan dos curdelas, rengüe, rengüe, rengüe,\nvan dos curdelas, litón, litón, litón,\ncon la garrafa al hombro, güi, güi, güi,\npor si es de veras, rengüe, rengüe, rengüe,\npor si es de veras, litón, litón, litón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por el mismo camino, güi, güi, güi,\nvan dos beatas, rengüe, rengüe, rengüe,\nvan dos beatas, litón, litón, litón,\nrecogiendo colillas, güi, güi, güi,\ncon una lata, rengüe, rengüe, rengüe,\ncon una lata, litón, litón, litón."
+        }
+      ]
+    },
+    {
+      "id": "tin-tin-catalina",
+      "numero": 40,
+      "titulo": "Tin, tin, Catalina",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Tin, tin, Catalina,\ntin, tin, Concepción,\nque a la puerta llama\nel viejo cagón. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por entrar en la tuya posada,\npor entrar en el tuyo mesón,\npor gozar de tu amor, Catalina,\nay, por gozar de tu amor, Concepción."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Tin, tin, Catalina,\ntin, tin, Concepción,\nque a la puerta llama\nel viejo cagón. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Tin, tin.\n—¿Quién es?\n—El viejo cagón.\n—Pase usted, pase usted, pase usted."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Por entrar en la tuya posada,\npor entrar en el tuyo mesón,\npor gozar de tu amor, Catalina,\nay, por gozar de tu amor, Concepción."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Tin, tin, Catalina,\ntin, tin, Concepción,\nque a la puerta llama\nel viejo cagón. (bis)"
+        }
+      ]
+    },
+    {
+      "id": "un-pastor-lleva-una-burra",
+      "numero": 41,
+      "titulo": "Un pastor lleva una burra",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Un pastor lleva una burra\ncargada de chocolate,\nlleva su chocolatero,\nsu molinillo y su anafe. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Tengo una morena\ncon los ojos negros\nque la quiero más\nque a mi corazón,\ny tengo una rubia\nque es muy saboría,\na esa no la quiero,\nay, no, no.\nPorque la morena\ntiene mucha gracia,\nque me dice: —Ju, malagueño,\nay, quítate del sol,\nque te pones moreno."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Un pastor lleva una burra\ncargada de huevos frescos,\ny en la mitad del camino\nse la compra un gallego. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Tengo una morena\ncon los ojos negros\nque la quiero más\nque a mi corazón,\ny tengo una rubia\nque es muy saboría,\na esa no la quiero,\nay, no, no.\nPorque la morena\ntiene mucha gracia,\nque me dice: —Ju, malagueño,\nay, quítate del sol,\nque te pones moreno."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Un pastor lleva una burra\ncargadita de pestiños;\nle pregunté para quién eran\ny me dijo que para el Niño. (bis)"
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Tengo una morena\ncon los ojos negros\nque la quiero más\nque a mi corazón,\ny tengo una rubia\nque es muy saboría,\na esa no la quiero,\nay, no, no.\nPorque la morena\ntiene mucha gracia,\nque me dice: —Ju, malagueño,\nay, quítate del sol,\nque te pones moreno."
+        },
+        {
+          "tipo": "nota",
+          "texto": "«Saboría» (sosa, sin gracia) se ha dejado como en la fuente porque no tiene equivalente directo que encaje en el verso. Revisar."
+        }
+      ]
+    },
+    {
+      "id": "una-pandereta-suena",
+      "numero": 42,
+      "titulo": "Una pandereta suena",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Una pandereta suena,\nuna pandereta suena,\nyo no sé por dónde irá;\ncamino de Belén lleva\ny hasta llegar al portal,\ny hasta llegar al portal."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al ruido que llevaba,\nal ruido que llevaba,\nun pobre anciano salió:\n—No me despiertes al Niño,\nque ahora poco se durmió,\nque ahora poco se durmió."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Me lo durmió una zagala,\nme lo durmió una zagala,\ncomo los rayos del sol;\ntuvo los pechos tan dulces\nque pudo dormir a Dios,\nque pudo dormir a Dios."
+        },
+        {
+          "tipo": "verso",
+          "texto": "María, Santa María,\nMaría, Santa María,\nMadre del Santo Varón,\nque fue a misa de parida\nal templo de Salomón,\nal templo de Salomón."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Al tomar el agua bendita,\nal tomar el agua bendita,\nel sacerdote la vio,\nle ha echado la estola encima,\nla llevó al altar mayor,\nla llevó al altar mayor."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Allí le han dicho una misa,\nallí le han dicho una misa,\nallí le han predicado un sermón,\ny todo se lo encomiendan\npor el Hijo que parió,\npor el Hijo que parió."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y una pandereta suena,\ny una pandereta suena,\nyo no sé por dónde irá;\ncamino de Belén lleva\ny hasta llegar al portal,\ny hasta llegar al portal."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena. (bis)"
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhan entrado los ratones\ny al pobre de San José\nle han roído los calzones."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena. (bis)"
+        }
+      ]
+    }
+  ]
+}

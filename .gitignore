@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dev-dist/
+src/assets/logos/
+src/assets/carteles/
+# El PDF de la fuente es de la Universidad de Cádiz: se guarda en local para revisar, no se publica.
+datos/fuentes/*.pdf
+*.log
+.DS_Store

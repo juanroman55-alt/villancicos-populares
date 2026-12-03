@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "aviso": "Versiones populares pendientes de revisar con el cancionero de la Bodeguilla.",
+  "villancicos": [
+    {
+      "id": "a-la-nanita-nana",
+      "numero": 1,
+      "titulo": "A la nanita nana",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "A la nanita nana,\nnanita ea, nanita ea,\nmi Jesús tiene sueño,\nbendito sea, bendito sea."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Fuentecilla que corres\nclara y sonora,\nruiseñor que en la selva\ncantando lloras,\ncallad mientras la cuna\nse balancea,\na la nanita nana,\nnanita ea."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "A la nanita nana,\nnanita ea, nanita ea,\nmi Jesús tiene sueño,\nbendito sea, bendito sea."
+        }
+      ]
+    },
+    {
+      "id": "la-marimorena",
+      "numero": 2,
+      "titulo": "Ande, ande, ande (La Marimorena)",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén\nhay estrellas, sol y luna,\nla Virgen y San José\ny el Niño que está en la cuna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Y si quieres comprar pan\nmás blanco que la azucena,\nen el portal de Belén\nla Virgen es panadera."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Un pastor comiendo sopas\nen el aire divisó\nun ángel que le decía:\nha nacido el Redentor."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."
+        }
+      ]
+    },
+    {
+      "id": "arre-borriquito",
+      "numero": 3,
+      "titulo": "Arre, borriquito",
+      "estrofas": [
+        {
+          "tipo": "estribillo",
+          "texto": "Arre, borriquito,\narre, burro, arre,\nanda más deprisa\nque llegamos tarde.\nArre, borriquito,\nvamos a Belén,\nque mañana es fiesta\ny al otro también."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Pendiente: añadir las coplas tal como se cantan en la Bodeguilla."
+        }
+      ]
+    },
+    {
+      "id": "camina-la-virgen-pura",
+      "numero": 4,
+      "titulo": "Camina la Virgen pura",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Camina la Virgen pura,\ncamina para Belén,\ny en la mitad del camino\npide el Niño de beber."
+        },
+        {
+          "tipo": "verso",
+          "texto": "No pidas agua, mi Niño,\nno pidas agua, mi bien,\nque los ríos vienen turbios\ny no se pueden beber."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Allá arriba, en aquel alto,\nhay un rico naranjel;\nlo guarda un pobre ciego,\npobre ciego, que no ve."
+        },
+        {
+          "tipo": "verso",
+          "texto": "—Ciego, dame una naranja\npara el Niño entretener.\n—Entre usted, Señora, y coja\nlas que haya menester."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen, como es tan buena,\nno ha cogido más que tres:\nuna se la dio a su Niño,\notra se la dio a José\ny otra se quedó en sus manos\npara la Virgen oler."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Apenas salió la Virgen,\nel ciego comenzó a ver."
+        }
+      ]
+    },
+    {
+      "id": "campana-sobre-campana",
+      "numero": 5,
+      "titulo": "Campana sobre campana",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Campana sobre campana,\ny sobre campana una,\nasómate a la ventana,\nverás al Niño en la cuna."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Recogido tu rebaño,\n¿a dónde vas, pastorcillo?\nVoy a llevar al portal\nrequesón, manteca y vino."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"
+        },
+        {
+          "tipo": "verso",
+          "texto": "Campana sobre campana,\ny sobre campana dos,\nasómate a esa ventana,\nporque está naciendo Dios."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"
+        }
+      ]
+    },
+    {
+      "id": "dime-nino-de-quien-eres",
+      "numero": 6,
+      "titulo": "Dime, Niño, ¿de quién eres?",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Dime, Niño, ¿de quién eres,\ntodo vestidito de blanco?\nSoy de la Virgen María\ny del Espíritu Santo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Resuenen con alegría\nlos cánticos de mi tierra\ny viva el Niño de Dios\nque nació en la Nochebuena."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Dime, Niño, ¿de quién eres\ny si te llamas Jesús?\nSoy amor en el pesebre\ny sufrimiento en la cruz."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Resuenen con alegría\nlos cánticos de mi tierra\ny viva el Niño de Dios\nque nació en la Nochebuena."
+        }
+      ]
+    },
+    {
+      "id": "esta-noche-es-nochebuena",
+      "numero": 7,
+      "titulo": "Esta noche es Nochebuena",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Esta noche es Nochebuena\ny no es noche de dormir,\nque está la Virgen de parto\ny a las doce ha de parir."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Esta noche es Nochebuena\ny mañana Navidad;\nsaca la bota, María,\nque me voy a emborrachar."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Nochebuena se viene,\nla Nochebuena se va,\ny nosotros nos iremos\ny no volveremos más."
+        }
+      ]
+    },
+    {
+      "id": "hacia-belen-va-una-burra",
+      "numero": 8,
+      "titulo": "Hacia Belén va una burra",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Hacia Belén va una burra, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\ncargada de chocolate.\nLleva su chocolatera, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nsu molinillo y su anafre."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "María, María,\nven acá corriendo,\nque el chocolatillo\nse lo están comiendo."
+        },
+        {
+          "tipo": "verso",
+          "texto": "En el portal de Belén, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nhan entrado los ratones,\ny al bendito San José, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nle han roído los calzones."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "María, María,\nven acá corriendo,\nque el chocolatillo\nse lo están comiendo."
+        }
+      ]
+    },
+    {
+      "id": "los-peces-en-el-rio",
+      "numero": 9,
+      "titulo": "Los peces en el río",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "La Virgen se está peinando\nentre cortina y cortina;\nlos cabellos son de oro\ny el peine de plata fina."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver a Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen lava pañales\ny los tiende en el romero,\nlos pajarillos cantando\ny el romero floreciendo."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver a Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."
+        },
+        {
+          "tipo": "verso",
+          "texto": "La Virgen se está lavando\ncon un poquito jabón;\nse le picaron las manos,\nmanos de mi corazón."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver a Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."
+        }
+      ]
+    },
+    {
+      "id": "madre-en-la-puerta-hay-un-nino",
+      "numero": 10,
+      "titulo": "Madre, en la puerta hay un niño",
+      "estrofas": [
+        {
+          "tipo": "verso",
+          "texto": "Madre, en la puerta hay un niño\nmás hermoso que el sol bello,\ndiciendo que tiene frío\nporque viene medio en cueros."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Pues dile que entre\ny se calentará,\nporque en esta tierra\nya no hay caridad."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Entró el Niño y se sentó,\ny mientras se calentaba\nle preguntó la patrona\nde qué tierra y de qué patria."
+        },
+        {
+          "tipo": "verso",
+          "texto": "Mi Padre es del cielo,\nmi Madre también;\nyo bajé a la tierra\npara padecer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Configuración para Netlify (solo se usa si publicas allí).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# El service worker no debe guardarse en caché, para que las actualizaciones lleguen a los móviles.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

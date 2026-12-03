@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Villancicos de Zambomba · Prototipo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<!--
+  PROTOTIPO DE REFERENCIA (no es el código final).
+  Recoge el diseño y el comportamiento aprobados. Los datos están copiados de datos/villancicos.json.
+-->
+<style>
+  :root{
+    --vino:#4A1420; --vino-texto:#7A1F2B; --albero:#E9C27A; --albero-osc:#9A6B1F;
+    --papel:#F6EFE3; --papel-claro:#FBF6EC; --tinta:#2A1A14; --tinta-suave:#6B5648;
+    --linea:#E6D8C2; --linea-osc:#D9C3A3; --crema:#FBF4E6; --crema-suave:#EADBC4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:#2b0b12}
+  body{display:flex;justify-content:center;font-family:Literata,Georgia,serif;color:var(--tinta)}
+  #app{width:100%;max-width:430px;height:100dvh;display:flex;flex-direction:column;background:var(--papel);overflow:hidden}
+  button{font-family:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid #C8902E;outline-offset:2px}
+  .display{font-family:Fraunces,Georgia,serif}
+  .kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--albero)}
+  .cab{background:var(--vino);color:var(--crema);padding:22px 20px 18px}
+  .cab h2{margin:4px 0 0;font-size:30px}
+  .scroll{flex:1;overflow-y:auto;min-height:0}
+  /* Portada */
+  .portada{flex:1;display:flex;flex-direction:column;background:var(--vino);color:var(--crema);position:relative;overflow:hidden}
+  .estrellas{position:absolute;inset:0;width:100%;height:100%}
+  .logos{position:relative;display:flex;justify-content:center;gap:20px;padding:56px 24px 0}
+  .logo{width:104px;height:104px;border-radius:50%;border:1.5px dashed var(--albero);display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;line-height:1.3;color:#F3DDB0;padding:10px}
+  .logo img{max-width:100%;max-height:100%;object-fit:contain}
+  .titulo{position:relative;padding:40px 32px 0;display:flex;flex-direction:column;gap:10px}
+  .titulo h1{margin:0;font-weight:700;font-size:50px;line-height:.98;color:var(--crema)}
+  .titulo p{margin:6px 0 0;font-size:16px;line-height:1.5;color:var(--crema-suave)}
+  .zambomba{position:relative;align-self:flex-end;margin:8px 34px 0 0}
+  .acciones{position:relative;margin-top:auto;padding:0 24px 40px;display:flex;flex-direction:column;gap:12px}
+  .btn-prim{height:56px;border:none;border-radius:14px;background:var(--albero);color:#3A0F18;font-size:18px;font-weight:600}
+  .btn-sec{height:52px;border:1.5px solid var(--albero);border-radius:14px;background:transparent;color:var(--crema);font-size:16px}
+  .pie{text-align:center;font-size:12px;color:#D9C3A3;margin-top:6px}
+  /* Índice */
+  .fila{width:100%;min-height:64px;display:flex;align-items:center;gap:14px;padding:10px 20px;border:none;border-bottom:1px solid var(--linea);background:transparent;text-align:left;color:var(--tinta)}
+  .num{width:34px;flex:none;font-size:20px;color:var(--albero-osc)}
+  .fila-txt{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+  .fila-tit{font-size:17px;font-weight:600}
+  .fila-sub{font-size:14px;color:var(--tinta-suave);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* Letra */
+  .cab-letra{background:var(--vino);color:var(--crema);padding:12px 12px 16px 8px;display:flex;flex-direction:column;gap:6px}
+  .barra{display:flex;align-items:center;justify-content:space-between}
+  .icono{width:44px;height:44px;border:none;background:transparent;color:var(--crema);display:flex;align-items:center;justify-content:center}
+  .tam{display:flex;align-items:center;gap:6px}
+  .tam button{width:44px;height:44px;border:1px solid #8C5A3C;border-radius:10px;background:transparent;color:var(--crema)}
+  .tam span{min-width:40px;text-align:center;font-size:13px;color:var(--albero)}
+  .cab-letra .kicker,.cab-letra h2{padding:0 12px}
+  .cab-letra h2{margin:0;font-size:28px;line-height:1.1}
+  .estrofas{padding:20px 24px 24px;display:flex;flex-direction:column;gap:20px}
+  .verso{margin:0;white-space:pre-line;line-height:1.55}
+  .estribillo{border-top:1px solid var(--linea-osc);border-bottom:1px solid var(--linea-osc);padding:10px 0 10px 18px;display:flex;flex-direction:column;gap:4px}
+  .estribillo span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--albero-osc)}
+  .estribillo p{margin:0;white-space:pre-line;font-style:italic;color:var(--vino-texto);line-height:1.55}
+  .nota{margin:0;padding:12px 14px;border:1.5px dashed #C8902E;border-radius:10px;font-size:14px;color:var(--tinta-suave)}
+  .navegar{display:flex;gap:10px;padding:10px 16px;border-top:1px solid var(--linea)}
+  .navegar button{flex:1;height:48px;border:1px solid var(--linea-osc);border-radius:12px;background:var(--papel-claro);color:var(--vino);font-size:15px}
+  /* Buscar */
+  .cab-buscar{display:flex;flex-direction:column;gap:12px}
+  .cab-buscar label{font-size:13px;color:var(--crema-suave)}
+  .cab-buscar input{height:48px;border:none;border-radius:12px;padding:0 14px;font-family:inherit;font-size:17px;color:var(--tinta);background:var(--papel-claro)}
+  .modos{display:flex;gap:8px}
+  .modos button{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--albero);background:transparent;color:var(--crema);font-size:14px}
+  .modos button[aria-pressed="true"]{background:var(--albero);color:#3A0F18}
+  .res{flex-direction:column;align-items:flex-start;gap:4px;padding:12px 20px}
+  mark{background:#F1D79A;color:var(--tinta);padding:0 2px}
+  .vacio{margin:24px;font-size:15px;color:var(--tinta-suave)}
+  /* Pestañas */
+  nav{display:flex;border-top:1px solid var(--linea);background:var(--papel-claro);padding:4px 8px calc(14px + env(safe-area-inset-bottom))}
+  nav button{flex:1;height:56px;border:none;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;color:var(--tinta-suave)}
+  nav button[aria-current="page"]{color:var(--vino-texto)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const DATOS = {"version": 1, "aviso": "Versiones populares pendientes de revisar con el cancionero de la Bodeguilla.", "villancicos": [{"id": "a-la-nanita-nana", "numero": 1, "titulo": "A la nanita nana", "estrofas": [{"tipo": "estribillo", "texto": "A la nanita nana,\nnanita ea, nanita ea,\nmi Jesús tiene sueño,\nbendito sea, bendito sea."}, {"tipo": "verso", "texto": "Fuentecilla que corres\nclara y sonora,\nruiseñor que en la selva\ncantando lloras,\ncallad mientras la cuna\nse balancea,\na la nanita nana,\nnanita ea."}, {"tipo": "estribillo", "texto": "A la nanita nana,\nnanita ea, nanita ea,\nmi Jesús tiene sueño,\nbendito sea, bendito sea."}]}, {"id": "la-marimorena", "numero": 2, "titulo": "Ande, ande, ande (La Marimorena)", "estrofas": [{"tipo": "estribillo", "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."}, {"tipo": "verso", "texto": "En el portal de Belén\nhay estrellas, sol y luna,\nla Virgen y San José\ny el Niño que está en la cuna."}, {"tipo": "estribillo", "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."}, {"tipo": "verso", "texto": "Y si quieres comprar pan\nmás blanco que la azucena,\nen el portal de Belén\nla Virgen es panadera."}, {"tipo": "estribillo", "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."}, {"tipo": "verso", "texto": "Un pastor comiendo sopas\nen el aire divisó\nun ángel que le decía:\nha nacido el Redentor."}, {"tipo": "estribillo", "texto": "Ande, ande, ande,\nla Marimorena,\nande, ande, ande,\nque es la Nochebuena."}]}, {"id": "arre-borriquito", "numero": 3, "titulo": "Arre, borriquito", "estrofas": [{"tipo": "estribillo", "texto": "Arre, borriquito,\narre, burro, arre,\nanda más deprisa\nque llegamos tarde.\nArre, borriquito,\nvamos a Belén,\nque mañana es fiesta\ny al otro también."}, {"tipo": "nota", "texto": "Pendiente: añadir las coplas tal como se cantan en la Bodeguilla."}]}, {"id": "camina-la-virgen-pura", "numero": 4, "titulo": "Camina la Virgen pura", "estrofas": [{"tipo": "verso", "texto": "Camina la Virgen pura,\ncamina para Belén,\ny en la mitad del camino\npide el Niño de beber."}, {"tipo": "verso", "texto": "No pidas agua, mi Niño,\nno pidas agua, mi bien,\nque los ríos vienen turbios\ny no se pueden beber."}, {"tipo": "verso", "texto": "Allá arriba, en aquel alto,\nhay un rico naranjel;\nlo guarda un pobre ciego,\npobre ciego, que no ve."}, {"tipo": "verso", "texto": "—Ciego, dame una naranja\npara el Niño entretener.\n—Entre usted, Señora, y coja\nlas que haya menester."}, {"tipo": "verso", "texto": "La Virgen, como es tan buena,\nno ha cogido más que tres:\nuna se la dio a su Niño,\notra se la dio a José\ny otra se quedó en sus manos\npara la Virgen oler."}, {"tipo": "verso", "texto": "Apenas salió la Virgen,\nel ciego comenzó a ver."}]}, {"id": "campana-sobre-campana", "numero": 5, "titulo": "Campana sobre campana", "estrofas": [{"tipo": "verso", "texto": "Campana sobre campana,\ny sobre campana una,\nasómate a la ventana,\nverás al Niño en la cuna."}, {"tipo": "estribillo", "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"}, {"tipo": "verso", "texto": "Recogido tu rebaño,\n¿a dónde vas, pastorcillo?\nVoy a llevar al portal\nrequesón, manteca y vino."}, {"tipo": "estribillo", "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"}, {"tipo": "verso", "texto": "Campana sobre campana,\ny sobre campana dos,\nasómate a esa ventana,\nporque está naciendo Dios."}, {"tipo": "estribillo", "texto": "Belén, campanas de Belén,\nque los ángeles tocan,\n¿qué nuevas me traéis?"}]}, {"id": "dime-nino-de-quien-eres", "numero": 6, "titulo": "Dime, Niño, ¿de quién eres?", "estrofas": [{"tipo": "verso", "texto": "Dime, Niño, ¿de quién eres,\ntodo vestidito de blanco?\nSoy de la Virgen María\ny del Espíritu Santo."}, {"tipo": "estribillo", "texto": "Resuenen con alegría\nlos cánticos de mi tierra\ny viva el Niño de Dios\nque nació en la Nochebuena."}, {"tipo": "verso", "texto": "Dime, Niño, ¿de quién eres\ny si te llamas Jesús?\nSoy amor en el pesebre\ny sufrimiento en la cruz."}, {"tipo": "estribillo", "texto": "Resuenen con alegría\nlos cánticos de mi tierra\ny viva el Niño de Dios\nque nació en la Nochebuena."}]}, {"id": "esta-noche-es-nochebuena", "numero": 7, "titulo": "Esta noche es Nochebuena", "estrofas": [{"tipo": "verso", "texto": "Esta noche es Nochebuena\ny no es noche de dormir,\nque está la Virgen de parto\ny a las doce ha de parir."}, {"tipo": "verso", "texto": "Esta noche es Nochebuena\ny mañana Navidad;\nsaca la bota, María,\nque me voy a emborrachar."}, {"tipo": "verso", "texto": "La Nochebuena se viene,\nla Nochebuena se va,\ny nosotros nos iremos\ny no volveremos más."}]}, {"id": "hacia-belen-va-una-burra", "numero": 8, "titulo": "Hacia Belén va una burra", "estrofas": [{"tipo": "verso", "texto": "Hacia Belén va una burra, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\ncargada de chocolate.\nLleva su chocolatera, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nsu molinillo y su anafre."}, {"tipo": "estribillo", "texto": "María, María,\nven acá corriendo,\nque el chocolatillo\nse lo están comiendo."}, {"tipo": "verso", "texto": "En el portal de Belén, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nhan entrado los ratones,\ny al bendito San José, rin, rin,\nyo me remendaba, yo me remendé,\nyo me eché un remiendo, yo me lo quité,\nle han roído los calzones."}, {"tipo": "estribillo", "texto": "María, María,\nven acá corriendo,\nque el chocolatillo\nse lo están comiendo."}]}, {"id": "los-peces-en-el-rio", "numero": 9, "titulo": "Los peces en el río", "estrofas": [{"tipo": "verso", "texto": "La Virgen se está peinando\nentre cortina y cortina;\nlos cabellos son de oro\ny el peine de plata fina."}, {"tipo": "estribillo", "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver a Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."}, {"tipo": "verso", "texto": "La Virgen lava pañales\ny los tiende en el romero,\nlos pajarillos cantando\ny el romero floreciendo."}, {"tipo": "estribillo", "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver a Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."}, {"tipo": "verso", "texto": "La Virgen se está lavando\ncon un poquito jabón;\nse le picaron las manos,\nmanos de mi corazón."}, {"tipo": "estribillo", "texto": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver a Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer."}]}, {"id": "madre-en-la-puerta-hay-un-nino", "numero": 10, "titulo": "Madre, en la puerta hay un niño", "estrofas": [{"tipo": "verso", "texto": "Madre, en la puerta hay un niño\nmás hermoso que el sol bello,\ndiciendo que tiene frío\nporque viene medio en cueros."}, {"tipo": "estribillo", "texto": "Pues dile que entre\ny se calentará,\nporque en esta tierra\nya no hay caridad."}, {"tipo": "verso", "texto": "Entró el Niño y se sentó,\ny mientras se calentaba\nle preguntó la patrona\nde qué tierra y de qué patria."}, {"tipo": "verso", "texto": "Mi Padre es del cielo,\nmi Madre también;\nyo bajé a la tierra\npara padecer."}]}]};
+const VILL = DATOS.villancicos;
+const TAMANOS = [15, 17, 20, 24, 28];
+const estado = { pantalla: "portada", actual: 0, tam: 1, consulta: "", modo: "todo" };
+const app = document.getElementById("app");
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const flecha = d => `<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="${d}"/></svg>`;
+
+function ir(p) { estado.pantalla = p; pintar(); }
+function abrir(i) { estado.actual = i; ir("letra"); }
+
+function portada() {
+  return `<div class="portada">
+    <svg class="estrellas" aria-hidden="true" viewBox="0 0 390 844" preserveAspectRatio="xMidYMin slice">
+      <g fill="#E9C27A"><circle cx="40" cy="70" r="1.6"/><circle cx="120" cy="40" r="1.1"/><circle cx="300" cy="60" r="1.8"/><circle cx="352" cy="130" r="1.1"/><circle cx="70" cy="190" r="1.1"/><circle cx="250" cy="160" r="1.3"/><circle cx="335" cy="250" r="1.6"/><circle cx="30" cy="300" r="1.2"/><circle cx="190" cy="100" r="1"/></g>
+      <path d="M300 92 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="#E9C27A"/>
+    </svg>
+    <div class="logos">
+      <div class="logo">Logo Ateneo Cultural Andaluz</div>
+      <div class="logo">Logo La Bodeguilla</div>
+    </div>
+    <div class="titulo">
+      <div class="kicker" style="font-size:13px;letter-spacing:.22em">Navidad en Jerez</div>
+      <h1 class="display">Villancicos de Zambomba</h1>
+      <p>Las letras de siempre, en el móvil, para cantar alrededor de la candela.</p>
+    </div>
+    <svg class="zambomba" role="img" aria-label="Zambomba con su caña" width="150" height="170" viewBox="0 0 150 170">
+      <path d="M70 4 L78 78" stroke="#E9C27A" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="78" cy="84" rx="44" ry="10" fill="#C8902E" stroke="#E9C27A" stroke-width="2"/>
+      <path d="M34 86 C30 120 44 156 78 160 C112 156 126 120 122 86" fill="#8A3A22" stroke="#E9C27A" stroke-width="2"/>
+      <path d="M40 112 C64 122 92 122 116 112" stroke="#E9C27A" stroke-width="1.5" fill="none"/>
+      <path d="M44 132 C66 140 90 140 112 132" stroke="#E9C27A" stroke-width="1.5" fill="none"/>
+    </svg>
+    <div class="acciones">
+      <button class="btn-prim" data-ir="indice">Abrir el cancionero</button>
+      <button class="btn-sec" data-ir="buscar">Buscar un villancico</button>
+      <div class="pie">Ateneo Cultural Andaluz · La Bodeguilla</div>
+    </div>
+  </div>`;
+}
+
+function indice() {
+  const filas = VILL.map((v, i) => `<button class="fila" data-abrir="${i}">
+      <span class="num display">${v.numero}</span>
+      <span class="fila-txt"><span class="fila-tit">${esc(v.titulo)}</span><span class="fila-sub">${esc(v.estrofas[0].texto.split("\n")[0])}</span></span>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+    </button>`).join("");
+  return `<div class="cab"><div class="kicker">Índice · ${VILL.length} villancicos</div><h2 class="display">Cancionero</h2></div>
+    <div class="scroll" style="padding:6px 0 12px">${filas}</div>`;
+}
+
+function letra() {
+  const v = VILL[estado.actual];
+  const fs = TAMANOS[estado.tam];
+  const estrofas = v.estrofas.map(e => {
+    if (e.tipo === "estribillo") return `<div class="estribillo"><span>Estribillo</span><p style="font-size:${fs}px">${esc(e.texto)}</p></div>`;
+    if (e.tipo === "nota") return `<p class="nota">${esc(e.texto)}</p>`;
+    return `<p class="verso" style="font-size:${fs}px">${esc(e.texto)}</p>`;
+  }).join("");
+  return `<div class="cab-letra">
+      <div class="barra">
+        <button class="icono" data-ir="indice" aria-label="Volver al índice">${flecha("M15 6l-6 6 6 6")}</button>
+        <div class="tam">
+          <button data-tam="-1" aria-label="Letra más pequeña" style="font-size:15px">A−</button>
+          <span>${fs} pt</span>
+          <button data-tam="1" aria-label="Letra más grande" style="font-size:20px">A+</button>
+        </div>
+      </div>
+      <div class="kicker">Nº ${v.numero}</div>
+      <h2 class="display">${esc(v.titulo)}</h2>
+    </div>
+    <div class="scroll"><div class="estrofas">${estrofas}</div></div>
+    <div class="navegar"><button data-mover="-1">‹ Anterior</button><button data-mover="1">Siguiente ›</button></div>`;
+}
+
+function resultados() {
+  const q = norm(estado.consulta.trim());
+  if (q.length < 2) return `<p class="vacio">Busca por título o por cualquier verso. No hace falta poner tildes.</p>`;
+  const out = [];
+  VILL.forEach((v, i) => {
+    let linea = null;
+    if (estado.modo !== "letra" && norm(v.titulo).includes(q)) linea = v.titulo;
+    if (!linea && estado.modo !== "titulo") {
+      for (const e of v.estrofas) {
+        const l = e.texto.split("\n").find(l => norm(l).includes(q));
+        if (l) { linea = l; break; }
+      }
+    }
+    if (linea) {
+      const idx = norm(linea).indexOf(q), ini = Math.max(0, idx - 22);
+      out.push(`<button class="fila res" data-abrir="${i}"><span class="fila-tit">${esc(v.titulo)}</span>
+        <span style="font-size:14px;color:var(--tinta-suave)">${ini > 0 ? "…" : ""}${esc(linea.slice(ini, idx))}<mark>${esc(linea.slice(idx, idx + q.length))}</mark>${esc(linea.slice(idx + q.length))}</span></button>`);
+    }
+  });
+  return out.length ? out.join("") : `<p class="vacio">Ningún villancico coincide con «${esc(estado.consulta)}».</p>`;
+}
+
+function buscar() {
+  const modos = [["todo", "Todo"], ["titulo", "Título"], ["letra", "Letra"]]
+    .map(([id, t]) => `<button data-modo="${id}" aria-pressed="${estado.modo === id}">${t}</button>`).join("");
+  return `<div class="cab cab-buscar">
+      <h2 class="display" style="margin:0">Buscar</h2>
+      <label for="q">Escribe un título o un trozo de letra</label>
+      <input id="q" type="search" value="${esc(estado.consulta)}" placeholder="p. ej. peces, campana, burra…" autocomplete="off">
+      <div class="modos">${modos}</div>
+    </div>
+    <div class="scroll" id="resultados" style="padding:4px 0 12px">${resultados()}</div>`;
+}
+
+function pestanas() {
+  const p = estado.pantalla;
+  const b = (dest, actual, d, t) => `<button data-ir="${dest}" ${actual ? 'aria-current="page"' : ""}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">${d}</svg>${t}</button>`;
+  return `<nav>
+    ${b("portada", false, '<path d="M4 11l8-7 8 7v9H4z"/>', "Portada")}
+    ${b("indice", p === "indice" || p === "letra", '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>', "Índice")}
+    ${b("buscar", p === "buscar", '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>', "Buscar")}
+  </nav>`;
+}
+
+function pintar() {
+  const p = estado.pantalla;
+  const cuerpo = p === "portada" ? portada() : p === "indice" ? indice() : p === "letra" ? letra() : buscar();
+  app.innerHTML = cuerpo + (p === "portada" ? "" : pestanas());
+  if (p === "buscar") {
+    const q = document.getElementById("q");
+    q.addEventListener("input", () => { estado.consulta = q.value; document.getElementById("resultados").innerHTML = resultados(); });
+  }
+}
+
+app.addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  const n = VILL.length;
+  if (b.dataset.ir) ir(b.dataset.ir);
+  else if (b.dataset.abrir) abrir(+b.dataset.abrir);
+  else if (b.dataset.tam) { estado.tam = Math.min(TAMANOS.length - 1, Math.max(0, estado.tam + +b.dataset.tam)); pintar(); }
+  else if (b.dataset.mover) { estado.actual = (estado.actual + +b.dataset.mover + n) % n; pintar(); }
+  else if (b.dataset.modo) { estado.modo = b.dataset.modo; pintar(); }
+});
+
+pintar();
+</script>
+</body>
+</html>
