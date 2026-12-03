@@ -1,47 +1,52 @@
-/* Estilos de la app. Copian el prototipo aprobado (diseno/prototipo.html) y la guía (diseno/estilo.md).
-   Diferencias acordadas por accesibilidad:
-   - Albero oscuro #85591A (en vez de #9A6B1F) para llegar a un contraste de 4.5:1 sobre el papel.
-   - Los filtros de búsqueda ocupan 44 px de alto al tocarlos, aunque se vean de 36 px. */
+/* Estilos de la app. Siguen el prototipo aprobado (diseno/prototipo.html) en medidas y comportamiento.
+   Paleta: verde y blanco andaluces (sustituye a la de vino y albero del prototipo).
+   Los nombres de las variables se mantienen para no tocar el resto del código:
+   --vino es ahora el verde de las cabeceras y --albero, el acento claro sobre ese verde.
+   Todos los textos superan 4.5:1 de contraste. Los filtros ocupan 44 px de alto al tocarlos. */
 :root {
-  --vino: #4a1420;
-  --vino-texto: #7a1f2b;
-  --albero: #e9c27a;
-  --albero-osc: #85591a;
-  --ocre: #c8902e;
-  --papel: #f6efe3;
-  --papel-claro: #fbf6ec;
-  --tinta: #2a1a14;
-  --tinta-suave: #6b5648;
-  --linea: #e6d8c2;
-  --linea-osc: #d9c3a3;
-  --crema: #fbf4e6;
-  --crema-suave: #eadbc4;
-  --resaltado: #f1d79a;
-  --texto-boton: #4a1420; /* texto de los botones claros (Anterior, Siguiente…) */
-  --marca-fondo: #7a1f2b; /* contador de la pestaña y botón de confirmar */
-  --marca-texto: #fbf4e6;
-  --exterior: #2b0b12; /* a los lados de la app en pantallas anchas */
+  --vino: #006837;          /* verde andaluz: portada, cabeceras */
+  --vino-texto: #00663a;    /* estribillos, pestaña activa, títulos */
+  --albero: #e6f4ea;        /* acento claro sobre el verde: botón principal, filtros activos */
+  --sobre-albero: #004d29;  /* texto sobre ese acento claro */
+  --albero-osc: #2e7d4f;    /* números del índice, etiqueta «Estribillo» */
+  --ocre: #2e7d4f;          /* borde de las notas */
+  --papel: #f6faf7;         /* fondo general: blanco con un punto de verde, para no deslumbrar */
+  --papel-claro: #ffffff;
+  --tinta: #13261b;
+  --tinta-suave: #4a5e51;
+  --linea: #dce8df;
+  --linea-osc: #c3d6c8;
+  --crema: #ffffff;         /* texto sobre el verde */
+  --crema-suave: #dcefe2;
+  --resaltado: #bfe6cb;     /* coincidencias de la búsqueda */
+  --texto-boton: #006837;   /* texto de los botones claros (Anterior, Siguiente…) */
+  --marca-fondo: #006837;   /* contador de la pestaña y botón de confirmar */
+  --marca-texto: #ffffff;
+  --borde-cabecera: rgba(255, 255, 255, 0.45); /* botones A−, A+ y modo noche */
+  --fondo-visor: rgba(4, 20, 11, 0.94);
+  --exterior: #0e2a1a;      /* a los lados de la app en pantallas anchas */
   --arriba: env(safe-area-inset-top, 0px);
   --abajo: env(safe-area-inset-bottom, 0px);
   color-scheme: light;
 }
 
 /* Modo noche: fondo oscuro y letra clara, para leer en la calle sin deslumbrar.
-   Las cabeceras y la portada ya son oscuras y no cambian. Todos los textos superan 4.5:1 de contraste. */
+   La portada y las cabeceras ya son verdes y no cambian. */
 :root[data-tema="noche"] {
-  --vino-texto: #eba59b;     /* estribillos y pestaña activa */
-  --albero-osc: #d9ae62;     /* números del índice y etiqueta «Estribillo» */
-  --papel: #1e0e12;
-  --papel-claro: #2a161b;
-  --tinta: #f1e4d0;
-  --tinta-suave: #bfa992;
-  --linea: #3a2329;
-  --linea-osc: #4d3037;
-  --resaltado: #7a5a12;
-  --texto-boton: #eba59b;
-  --marca-fondo: #eba59b;
-  --marca-texto: #1e0e12;
-  --exterior: #0f0608;
+  --vino-texto: #86d9a6;     /* estribillos y pestaña activa */
+  --albero-osc: #8fd3a8;     /* números del índice y etiqueta «Estribillo» */
+  --ocre: #8fd3a8;
+  --papel: #0f1a14;
+  --papel-claro: #16251c;
+  --tinta: #e6f2ea;
+  --tinta-suave: #a8bfb0;
+  --linea: #22362a;
+  --linea-osc: #2e4a39;
+  --resaltado: #2f6b45;
+  --texto-boton: #86d9a6;
+  --marca-fondo: #86d9a6;
+  --marca-texto: #0f1a14;
+  --exterior: #050c08;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -65,7 +70,7 @@ body {
 }
 button { font-family: inherit; cursor: pointer; }
 button:disabled { cursor: default; opacity: 0.4; }
-:focus-visible { outline: 2px solid var(--ocre); outline-offset: 2px; }
+:focus-visible { outline: 2px solid #0b3d20; outline-offset: 3px; box-shadow: 0 0 0 3px #ffffff; }
 [tabindex="-1"]:focus { outline: none; }
 .display { font-family: Fraunces, Georgia, serif; }
 .kicker { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--albero); }
@@ -82,7 +87,7 @@ button:disabled { cursor: default; opacity: 0.4; }
   flex: 1; display: flex; flex-direction: column; min-height: 0;
   background: var(--vino); color: var(--crema); position: relative; overflow-x: hidden; overflow-y: auto;
 }
-.estrellas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.estrellas { color: var(--albero); opacity: 0.8; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .logos {
   position: relative; display: flex; justify-content: center; align-items: center; gap: 16px;
   padding: calc(48px + var(--arriba)) 24px 0;
@@ -90,7 +95,7 @@ button:disabled { cursor: default; opacity: 0.4; }
 .logo {
   width: 104px; height: 104px; flex: none; border-radius: 50%; border: 1.5px dashed var(--albero);
   display: flex; align-items: center; justify-content: center; text-align: center;
-  font-size: 12px; line-height: 1.3; color: #f3ddb0; padding: 10px;
+  font-size: 12px; line-height: 1.3; color: var(--crema-suave); padding: 10px;
 }
 .logo-img {
   display: block; height: 96px; width: auto; max-width: 180px; object-fit: contain;
@@ -105,7 +110,7 @@ button:disabled { cursor: default; opacity: 0.4; }
 .cartel { flex: 1; max-width: 150px; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .cartel img {
   display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover;
-  border-radius: 10px; border: 1.5px solid var(--albero); background: #3a0f18;
+  border-radius: 10px; border: 1.5px solid var(--albero); background: var(--vino);
 }
 .cartel button { display: block; width: 100%; padding: 0; border: none; background: none; border-radius: 10px; }
 .cartel figcaption { font-size: 17px; font-weight: 700; color: var(--albero); text-align: center; }
@@ -115,7 +120,7 @@ button:disabled { cursor: default; opacity: 0.4; }
 }
 .btn-prim {
   min-height: 56px; border: none; border-radius: 14px; background: var(--albero);
-  color: #3a0f18; font-size: 18px; font-weight: 600;
+  color: var(--sobre-albero); font-size: 18px; font-weight: 600;
 }
 .btn-sec {
   min-height: 52px; border: 1.5px solid var(--albero); border-radius: 14px;
@@ -125,13 +130,13 @@ button:disabled { cursor: default; opacity: 0.4; }
   min-height: 44px; border: none; background: transparent; color: var(--albero);
   font-size: 16px; text-decoration: underline; text-underline-offset: 4px;
 }
-.pie { text-align: center; font-size: 12px; color: var(--linea-osc); margin-top: 6px; }
+.pie { text-align: center; font-size: 12px; color: var(--crema-suave); margin-top: 6px; }
 /* Cartel ampliado a pantalla completa */
 .visor {
   width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0;
   border: none; background: transparent; overflow: hidden;
 }
-.visor::backdrop { background: rgba(20, 5, 9, 0.94); }
+.visor::backdrop { background: var(--fondo-visor); }
 .visor img {
   display: block; width: 100%; height: 100%; object-fit: contain;
   padding: calc(64px + var(--arriba)) 12px calc(16px + var(--abajo));
@@ -173,10 +178,10 @@ button:disabled { cursor: default; opacity: 0.4; }
   display: flex; align-items: center; justify-content: center; border-radius: 10px;
 }
 .tam .btn-tema { display: flex; align-items: center; justify-content: center; margin-right: 8px; }
-.btn-tema[aria-pressed="true"] { background: var(--albero); border-color: var(--albero); color: #3a0f18; }
+.btn-tema[aria-pressed="true"] { background: var(--albero); border-color: var(--albero); color: var(--sobre-albero); }
 .tam { display: flex; align-items: center; gap: 6px; }
 .tam button {
-  width: 44px; height: 44px; border: 1px solid #8c5a3c; border-radius: 10px;
+  width: 44px; height: 44px; border: 1px solid var(--borde-cabecera); border-radius: 10px;
   background: transparent; color: var(--crema);
 }
 .tam span { min-width: 44px; text-align: center; font-size: 13px; color: var(--albero); }
@@ -221,7 +226,7 @@ button:disabled { cursor: default; opacity: 0.4; }
   height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid var(--albero);
   display: flex; align-items: center; gap: 6px;
 }
-.modos button[aria-pressed="true"] > span { background: var(--albero); color: #3a0f18; }
+.modos button[aria-pressed="true"] > span { background: var(--albero); color: var(--sobre-albero); }
 .res { flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px 20px; }
 .res-linea { font-size: 14px; color: var(--tinta-suave); }
 mark { background: var(--resaltado); color: var(--tinta); padding: 0 2px; border-radius: 2px; }

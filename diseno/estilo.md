@@ -3,6 +3,13 @@
 Ambiente: una noche de diciembre en un patio de Jerez, con color vino, albero y la luz de la candela.
 
 ## Colores
+
+> **Cambio aprobado por el propietario (diciembre de 2026): la paleta es ahora verde y blanca andaluza.**
+> Los colores vigentes están en `src/estilos.css` (bloque `:root` y modo noche en `:root[data-tema="noche"]`).
+> Verde principal #006837 (portada, cabeceras, icono); texto sobre verde #FFFFFF; acento claro #E6F4EA;
+> verde de textos #00663A; fondo #F6FAF7; tinta #13261B. La tabla siguiente es la paleta original del prototipo
+> y se conserva solo como referencia; las tipografías y medidas siguen vigentes.
+
 | Nombre | Hex | Uso |
 |---|---|---|
 | Vino | #4A1420 | Fondo de la portada y cabeceras |

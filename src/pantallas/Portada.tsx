@@ -118,12 +118,12 @@ export function Portada() {
   return (
     <main className="portada">
       <svg className="estrellas" aria-hidden="true" viewBox="0 0 390 844" preserveAspectRatio="xMidYMin slice">
-        <g fill="#E9C27A">
+        <g fill="currentColor">
           <circle cx="40" cy="70" r="1.6" /><circle cx="120" cy="40" r="1.1" /><circle cx="300" cy="60" r="1.8" />
           <circle cx="352" cy="130" r="1.1" /><circle cx="70" cy="190" r="1.1" /><circle cx="250" cy="160" r="1.3" />
           <circle cx="335" cy="250" r="1.6" /><circle cx="30" cy="300" r="1.2" /><circle cx="190" cy="100" r="1" />
         </g>
-        <path d="M300 92 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="#E9C27A" />
+        <path d="M300 92 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="currentColor" />
       </svg>
 
       <div className="logos">
