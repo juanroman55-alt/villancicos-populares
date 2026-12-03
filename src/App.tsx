@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { BarraInferior } from "./BarraInferior";
 import { buscarPorId } from "./datos";
+import { Ayuda } from "./pantallas/Ayuda";
 import { Buscar, type ModoBusqueda } from "./pantallas/Buscar";
 import { Indice } from "./pantallas/Indice";
 import { Letra } from "./pantallas/Letra";
@@ -19,6 +20,8 @@ export function App() {
   let pantalla;
   if (ruta.pantalla === "buscar") {
     pantalla = <Buscar consulta={consulta} modo={modo} alCambiarConsulta={setConsulta} alCambiarModo={setModo} />;
+  } else if (ruta.pantalla === "ayuda") {
+    pantalla = <Ayuda />;
   } else if (ruta.pantalla === "noche") {
     pantalla = <Noche />;
   } else if (ruta.pantalla === "letra" && buscarPorId(ruta.id) >= 0) {

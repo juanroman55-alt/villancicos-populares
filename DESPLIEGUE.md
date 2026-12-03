@@ -140,6 +140,13 @@ Para repartirla en una zambomba, lo más cómodo es imprimir un **código QR** c
 
 ---
 
+### Vista previa al compartir por WhatsApp
+
+Al pegar el enlace en WhatsApp aparece una tarjeta con imagen (`public/compartir.jpg`), título y descripción.
+Esos datos están en `index.html`, en las líneas `og:…`. Si algún día la app cambia de dirección
+(por ejemplo, a Netlify o a un dominio propio), hay que cambiar ahí la dirección en `og:url` y `og:image`.
+WhatsApp guarda la vista previa un tiempo: si la cambias, puede tardar en verse la nueva.
+
 ## 6. Más adelante: Android con Capacitor
 
 No está hecho todavía, pero la app ya está preparada: usa rutas relativas y navegación con `#`,

@@ -31,6 +31,7 @@ export default defineConfig({
       },
       workbox: {
         // Todo lo necesario se guarda en el móvil la primera vez: letras, tipografías, logos e iconos.
+        // compartir.jpg (la vista previa de WhatsApp) no hace falta dentro de la app: no se guarda.
         globPatterns: ["**/*.{js,css,html,svg,png,webp,woff2}"],
         navigateFallback: "index.html",
       },

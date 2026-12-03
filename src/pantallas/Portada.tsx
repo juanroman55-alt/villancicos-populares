@@ -151,6 +151,9 @@ export function Portada() {
         <button type="button" className="btn-sec" onClick={() => ir({ pantalla: "buscar" })}>
           Buscar un villancico
         </button>
+        <button type="button" className="btn-enlace" onClick={() => ir({ pantalla: "ayuda" })}>
+          Cómo se usa
+        </button>
         <div className="pie">Ateneo Cultural Andaluz · La Bodeguilla</div>
       </div>
     </main>

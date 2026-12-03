@@ -7,6 +7,7 @@ export type Ruta =
   | { pantalla: "indice" }
   | { pantalla: "buscar" }
   | { pantalla: "noche" }
+  | { pantalla: "ayuda" }
   // `desdeNoche`: la letra se abrió desde «Esta noche cantamos»; Anterior y Siguiente siguen esa lista.
   | { pantalla: "letra"; id: string; desdeNoche?: boolean };
 
@@ -14,6 +15,7 @@ function leer(): Ruta {
   const [pantalla, id] = location.hash.replace(/^#\/?/, "").split("/");
   if (pantalla === "indice") return { pantalla: "indice" };
   if (pantalla === "buscar") return { pantalla: "buscar" };
+  if (pantalla === "ayuda") return { pantalla: "ayuda" };
   if (pantalla === "noche" && id) return { pantalla: "letra", id: decodeURIComponent(id), desdeNoche: true };
   if (pantalla === "noche") return { pantalla: "noche" };
   if (pantalla === "letra" && id) return { pantalla: "letra", id: decodeURIComponent(id) };
