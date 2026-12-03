@@ -189,13 +189,35 @@ button:disabled { cursor: default; opacity: 0.4; }
 }
 .modos button > span {
   height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid var(--albero);
-  display: flex; align-items: center;
+  display: flex; align-items: center; gap: 6px;
 }
 .modos button[aria-pressed="true"] > span { background: var(--albero); color: #3a0f18; }
 .res { flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px 20px; }
 .res-linea { font-size: 14px; color: var(--tinta-suave); }
 mark { background: var(--resaltado); color: var(--tinta); padding: 0 2px; border-radius: 2px; }
 .vacio { margin: 24px; font-size: 15px; line-height: 1.5; color: var(--tinta-suave); }
+
+/* Favoritos y «Esta noche cantamos» */
+.cab-indice .modos { margin: 8px 0 -8px; }
+.acciones-letra { padding: 0 12px; margin: 2px 0 -6px; }
+.btn-claro {
+  min-height: 48px; padding: 0 18px; border: 1px solid var(--linea-osc); border-radius: 12px;
+  background: var(--papel-claro); color: var(--vino); font-size: 16px;
+}
+.btn-claro.peligro { background: var(--vino-texto); border-color: var(--vino-texto); color: var(--crema); }
+.noche-vacia { display: flex; flex-direction: column; align-items: center; }
+.noche-vacia .vacio { text-align: center; }
+.lista-noche { list-style: none; margin: 0; padding: 0; }
+.lista-noche li { display: flex; align-items: center; border-bottom: 1px solid var(--linea); }
+.lista-noche .fila { flex: 1; min-width: 0; border-bottom: none; padding-right: 4px; }
+.controles { display: flex; flex: none; padding-right: 8px; }
+.icono-claro {
+  width: 44px; height: 44px; border: none; border-radius: 10px; background: transparent;
+  color: var(--vino-texto); display: flex; align-items: center; justify-content: center;
+}
+.icono-claro:active:not(:disabled) { background: var(--linea); }
+.noche-acciones { display: flex; flex-direction: column; gap: 10px; padding: 20px 20px 0; }
+.noche-acciones:empty { display: none; }
 
 /* Barra inferior */
 nav.pestanas {
@@ -207,3 +229,9 @@ nav.pestanas button {
   align-items: center; justify-content: center; gap: 3px; font-size: 12px; color: var(--tinta-suave);
 }
 nav.pestanas button[aria-current="page"] { color: var(--vino-texto); font-weight: 600; }
+.con-contador { position: relative; display: flex; }
+.contador {
+  position: absolute; top: -6px; right: -13px; min-width: 18px; height: 18px; padding: 0 5px;
+  border-radius: 9px; background: var(--vino-texto); color: var(--crema);
+  font-size: 11px; font-weight: 700; line-height: 18px; text-align: center;
+}

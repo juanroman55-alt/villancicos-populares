@@ -29,6 +29,7 @@ src/
   datos.ts               lectura del JSON
   ruta.ts                navegación (#/indice, #/letra/…, #/buscar)
   hooks.ts               tamaño de letra recordado y pantalla siempre encendida
-  pantallas/             Portada, Índice, Letra y Buscar
+  listas.ts              favoritos y lista «Esta noche cantamos» (guardados en el móvil)
+  pantallas/             Portada, Índice, Letra, Buscar y Esta noche
   estilos.css            estilos del prototipo
 ```

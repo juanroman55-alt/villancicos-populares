@@ -6,18 +6,29 @@ export type Ruta =
   | { pantalla: "portada" }
   | { pantalla: "indice" }
   | { pantalla: "buscar" }
-  | { pantalla: "letra"; id: string };
+  | { pantalla: "noche" }
+  // `desdeNoche`: la letra se abrió desde «Esta noche cantamos»; Anterior y Siguiente siguen esa lista.
+  | { pantalla: "letra"; id: string; desdeNoche?: boolean };
 
 function leer(): Ruta {
   const [pantalla, id] = location.hash.replace(/^#\/?/, "").split("/");
   if (pantalla === "indice") return { pantalla: "indice" };
   if (pantalla === "buscar") return { pantalla: "buscar" };
+  if (pantalla === "noche" && id) return { pantalla: "letra", id: decodeURIComponent(id), desdeNoche: true };
+  if (pantalla === "noche") return { pantalla: "noche" };
   if (pantalla === "letra" && id) return { pantalla: "letra", id: decodeURIComponent(id) };
   return { pantalla: "portada" };
 }
 
 function aHash(r: Ruta): string {
-  return r.pantalla === "letra" ? `#/letra/${encodeURIComponent(r.id)}` : r.pantalla === "portada" ? "#/" : `#/${r.pantalla}`;
+  switch (r.pantalla) {
+    case "portada":
+      return "#/";
+    case "letra":
+      return `#/${r.desdeNoche ? "noche" : "letra"}/${encodeURIComponent(r.id)}`;
+    default:
+      return `#/${r.pantalla}`;
+  }
 }
 
 /** Cambia de pantalla. Con `reemplazar` no se añade un paso al historial (Anterior/Siguiente). */

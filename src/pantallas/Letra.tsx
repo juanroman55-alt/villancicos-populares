@@ -1,7 +1,8 @@
 import { useEffect, useRef } from "react";
 import { VILLANCICOS, type Estrofa } from "../datos";
 import { usePantallaEncendida, useTamanoLetra } from "../hooks";
-import { IconoAdelante, IconoAtras } from "../iconos";
+import { IconoAdelante, IconoAtras, IconoEstrella, IconoLuna } from "../iconos";
+import { estaNoche, favoritos, useEstaNoche, useFavoritos } from "../listas";
 import { ir } from "../ruta";
 
 function EstrofaVista({ estrofa, tamano }: { estrofa: Estrofa; tamano: number }) {
@@ -22,11 +23,22 @@ function EstrofaVista({ estrofa, tamano }: { estrofa: Estrofa; tamano: number })
   }
 }
 
-export function Letra({ indice }: { indice: number }) {
+export function Letra({ indice, desdeNoche = false }: { indice: number; desdeNoche?: boolean }) {
   const v = VILLANCICOS[indice];
   const n = VILLANCICOS.length;
-  const anterior = VILLANCICOS[(indice - 1 + n) % n];
-  const siguiente = VILLANCICOS[(indice + 1) % n];
+  const listaNoche = useEstaNoche();
+  const esFavorito = useFavoritos().includes(v.id);
+  const enNoche = listaNoche.includes(v.id);
+
+  // Abierto desde «Esta noche cantamos»: Anterior y Siguiente siguen el orden de esa lista, sin dar la vuelta.
+  // Si no (o si se quita de la lista mientras se lee), siguen el índice y dan la vuelta al llegar al final.
+  const enModoLista = desdeNoche && enNoche;
+  const pos = listaNoche.indexOf(v.id);
+  const porId = (id: string | undefined) => VILLANCICOS.find((x) => x.id === id);
+  const anterior = enModoLista ? porId(listaNoche[pos - 1]) : VILLANCICOS[(indice - 1 + n) % n];
+  const siguiente = enModoLista ? porId(listaNoche[pos + 1]) : VILLANCICOS[(indice + 1) % n];
+  const abrir = (id: string) => ir({ pantalla: "letra", id, desdeNoche: enModoLista }, true);
+
   const { tamano, puedeBajar, puedeSubir, cambiar } = useTamanoLetra();
   const contenido = useRef<HTMLDivElement>(null);
   const titulo = useRef<HTMLHeadingElement>(null);
@@ -41,15 +53,21 @@ export function Letra({ indice }: { indice: number }) {
     return () => {
       document.title = "Villancicos populares";
     };
-  }, [v]);
+  }, [v.id]);
 
   return (
     <>
       <header className="cab-letra">
         <div className="barra">
-          <button type="button" className="icono" aria-label="Volver al índice" onClick={() => ir({ pantalla: "indice" })}>
-            <IconoAtras />
-          </button>
+          {desdeNoche ? (
+            <button type="button" className="icono" aria-label="Volver a Esta noche cantamos" onClick={() => ir({ pantalla: "noche" })}>
+              <IconoAtras />
+            </button>
+          ) : (
+            <button type="button" className="icono" aria-label="Volver al índice" onClick={() => ir({ pantalla: "indice" })}>
+              <IconoAtras />
+            </button>
+          )}
           <div className="tam">
             <button type="button" aria-label="Letra más pequeña" style={{ fontSize: 15 }} disabled={!puedeBajar} onClick={() => cambiar(-1)}>
               A−
@@ -62,8 +80,19 @@ export function Letra({ indice }: { indice: number }) {
             </button>
           </div>
         </div>
-        <div className="kicker">Nº {v.numero}</div>
+        <div className="kicker">
+          Nº {v.numero}
+          {enModoLista && ` · Esta noche ${pos + 1} de ${listaNoche.length}`}
+        </div>
         <h2 className="display" ref={titulo} tabIndex={-1}>{v.titulo}</h2>
+        <div className="modos acciones-letra">
+          <button type="button" aria-pressed={esFavorito} onClick={() => favoritos.alternar(v.id)}>
+            <span><IconoEstrella tam={18} relleno={esFavorito} />Favorito</span>
+          </button>
+          <button type="button" aria-pressed={enNoche} onClick={() => estaNoche.alternar(v.id)}>
+            <span><IconoLuna tam={18} relleno={enNoche} />Esta noche</span>
+          </button>
+        </div>
       </header>
 
       <main className="scroll" ref={contenido}>
@@ -75,10 +104,12 @@ export function Letra({ indice }: { indice: number }) {
       </main>
 
       <div className="navegar">
-        <button type="button" aria-label={`Anterior: ${anterior.titulo}`} onClick={() => ir({ pantalla: "letra", id: anterior.id }, true)}>
+        <button type="button" disabled={!anterior} aria-label={anterior ? `Anterior: ${anterior.titulo}` : "Anterior"}
+          onClick={() => anterior && abrir(anterior.id)}>
           <IconoAtras tam={18} /> Anterior
         </button>
-        <button type="button" aria-label={`Siguiente: ${siguiente.titulo}`} onClick={() => ir({ pantalla: "letra", id: siguiente.id }, true)}>
+        <button type="button" disabled={!siguiente} aria-label={siguiente ? `Siguiente: ${siguiente.titulo}` : "Siguiente"}
+          onClick={() => siguiente && abrir(siguiente.id)}>
           Siguiente <IconoAdelante tam={18} />
         </button>
       </div>
