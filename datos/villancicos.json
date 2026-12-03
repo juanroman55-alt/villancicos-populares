@@ -461,10 +461,6 @@
           "texto": "Que se duerma,\ndos jilguerillos del campo,\npara que el Niño se duerma,\nuna nana a mi Niño cantando,\na ver si el sueño le llega;\nMaría sigue velando."
         },
         {
-          "tipo": "nota",
-          "texto": "En el libreto esta estrofa empieza «Se duerma, dos jilguerillos del campo…» y no se entiende bien. Revisar."
-        },
-        {
           "tipo": "verso",
           "texto": "Tres magos desde el Oriente\nle trajeron tres regalos,\ntres magos desde el Oriente\ny a sus plantas se han postrado,\ny tras darle los presentes\nuna nana le han cantado."
         },
@@ -486,10 +482,6 @@
         {
           "tipo": "estribillo",
           "texto": "Con azúcar y canela,\nperejiles y hierbabuena,\nque de la casa, que de María,\nque para que sean de las más buenas."
-        },
-        {
-          "tipo": "nota",
-          "texto": "El libreto trae «que de la casa que de maria; que pa´que sean de las más buena». Puede faltar algo. Revisar con Esencia."
         },
         {
           "tipo": "verso",
@@ -1728,10 +1720,6 @@
         {
           "tipo": "estribillo",
           "texto": "Vamos a Belén,\nvamos sin tardar,\nen burro y a pie,\ndescalzo y verás,\nvamos a Belén\nvolando, volando,\ny al Rey de los cielos\nle iremos cantando."
-        },
-        {
-          "tipo": "nota",
-          "texto": "Se dejan como en el libreto «barbá» (la papada del cerdo) y «pringás» (pringadas), porque cambian la rima. Revisar."
         }
       ]
     },
@@ -1966,11 +1954,7 @@
         },
         {
           "tipo": "verso",
-          "texto": "La Virgen va caminando\nen la mulita los moños,\ny San José va detrás\ndándole al Niño madroños."
-        },
-        {
-          "tipo": "nota",
-          "texto": "El libreto dice «en la mulita los moños»; no se entiende bien. Revisar."
+          "texto": "La Virgen va caminando,\ny San José va detrás\ndándole al Niño madroños."
         },
         {
           "tipo": "estribillo",
@@ -2352,10 +2336,6 @@
           "texto": "San José, que es buen mozo,\nla pretendía, (bis)\npero era vergonzoso\ny no se atrevía. (bis)\nY nunca le dijo nada,\nqueriéndola de verdad,\ny el brillo que había en sus ojos\nse lo ponían y «cabilá». (bis)"
         },
         {
-          "tipo": "nota",
-          "texto": "El último verso está así en el libreto («se lo ponían y “cabilá”») y no se entiende bien. Revisar."
-        },
-        {
           "tipo": "verso",
           "texto": "Tiene que tiene, tiene,\ny en el sombrero, (bis)\nuna matita verde\ndel limonero. (bis)\nHuele que huele, huele,\nhuele a romero, (bis)\nla cuna que está haciendo\nmi carpintero. (bis)"
         },
@@ -2551,16 +2531,24 @@
           "texto": "Este precioso Niño,\nyo me muero por él,\nsus ojitos me encantan,\nsu boquita también.\nSu Madre lo acaricia,\nJosé se mira en él,\ny los dos extasiados\ncontemplan aquel ser,\ncontemplan aquel ser."
         },
         {
+          "tipo": "estribillo",
+          "texto": "Vamos, pastores, vamos,\nvamos para Belén,\na ver en aquel Niño\nla gloria del Edén,\na ver en aquel Niño\nla gloria del Edén."
+        },
+        {
           "tipo": "verso",
           "texto": "Yo, pobre gitanita,\nno sé qué le diré;\nsi la buenaventura,\neso no puede ser.\nLe diré que me perdone\nlo mucho que pequé,\ny en la mansión eterna\nun ladito me dé,\nun ladito me dé."
+        },
+        {
+          "tipo": "estribillo",
+          "texto": "Vamos, pastores, vamos,\nvamos para Belén,\na ver en aquel Niño\nla gloria del Edén,\na ver en aquel Niño\nla gloria del Edén."
         },
         {
           "tipo": "verso",
           "texto": "Es tan lindo mi Niño\nque nunca podrá ser\nque su belleza copien\nel lápiz y el pincel,\nporque el eterno Padre,\ncon su inmenso poder,\nquiso que el Hijo fuera\ninmenso como él,\ninmenso como él."
         },
         {
-          "tipo": "nota",
-          "texto": "El libreto no marca dónde se repite el estribillo; normalmente se canta entre estrofa y estrofa."
+          "tipo": "estribillo",
+          "texto": "Vamos, pastores, vamos,\nvamos para Belén,\na ver en aquel Niño\nla gloria del Edén,\na ver en aquel Niño\nla gloria del Edén."
         }
       ]
     },
@@ -2610,6 +2598,10 @@
       "estrofas": [
         {
           "tipo": "verso",
+          "texto": "…Y traerle ropitas al Niño,\nque tiene frío\ny está tiritando…"
+        },
+        {
+          "tipo": "verso",
           "texto": "Y el Niño Dios ha nacido\nen medio de la calle Nueva,\nentre tomillo y romero,\nalbahaca y hierbabuena…"
         },
         {
@@ -2631,10 +2623,6 @@
         {
           "tipo": "estribillo",
           "texto": "Venid, gitanos,\nvenid, gitanas,\nvenid cantando…\ny traerle ropitas al Niño,\nque tiene frío\ny está tiritando…"
-        },
-        {
-          "tipo": "nota",
-          "texto": "El libreto lo da incompleto (empieza por «… y traerle ropitas al Niño») y no marca dónde va el estribillo. Revisar con Esencia."
         }
       ]
     },
@@ -2779,7 +2767,7 @@
         },
         {
           "tipo": "verso",
-          "texto": "—A mí no me marea el barco\nni el humo de las candelas, (bis)\nque a los dos días de casado\nme mandan para la guerra. (bis)"
+          "texto": "—A mí no me marea el barco\nni el humo de las calderas, (bis)\nque a los dos días de casado\nme mandan para la guerra. (bis)"
         },
         {
           "tipo": "verso",
