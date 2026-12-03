@@ -33,6 +33,10 @@ export const IconoLupa = (p: Props) => (
 export const IconoEstrella = (p: Props) => (
   <Icono grosor={1.8} {...p}><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" /></Icono>
 );
+/** Flecha saliendo de un cuadro: el enlace se abre fuera de la app. */
+export const IconoExterno = (p: Props) => (
+  <Icono grosor={1.8} {...p}><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></Icono>
+);
 /** Círculo medio relleno: el botón del modo noche. */
 export const IconoContraste = (p: Props) => (
   <Icono grosor={1.8} {...p}>

@@ -40,6 +40,18 @@ export function primerVerso(v: Villancico): string {
   return e ? e.texto.split("\n")[0] : "";
 }
 
+/**
+ * Enlaces de búsqueda del villancico en YouTube y Spotify (no se elige ninguna grabación concreta).
+ * Se añade «zambomba Jerez» en YouTube para que salgan antes las versiones de aquí.
+ */
+export function enlacesEscuchar(v: Villancico) {
+  const titulo = v.titulo.replace(/[¿?¡!(),.]/g, " ").replace(/\s+/g, " ").trim();
+  return {
+    youtube: `https://www.youtube.com/results?search_query=${encodeURIComponent(`${titulo} zambomba Jerez`)}`,
+    spotify: `https://open.spotify.com/search/${encodeURIComponent(`${titulo} villancico`)}`,
+  };
+}
+
 /** Quita tildes y mayúsculas. Conserva la longitud del texto, así se puede resaltar lo encontrado. */
 export function normalizar(s: string): string {
   return s.normalize("NFC").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();

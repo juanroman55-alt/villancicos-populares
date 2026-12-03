@@ -245,6 +245,18 @@ mark { background: var(--resaltado); color: var(--tinta); padding: 0 2px; border
 .noche-acciones { display: flex; flex-direction: column; gap: 10px; padding: 20px 20px 0; }
 .noche-acciones:empty { display: none; }
 
+/* «Escúchalo»: búsqueda en YouTube y Spotify al final de cada letra */
+.escuchar { margin-top: 8px; padding-top: 18px; border-top: 1px solid var(--linea-osc); }
+.escuchar h3 {
+  margin: 0; font-size: 11px; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--albero-osc); font-family: Literata, Georgia, serif;
+}
+.escuchar p { margin: 6px 0 12px; font-size: 14px; line-height: 1.45; color: var(--tinta-suave); }
+.escuchar-botones { display: flex; gap: 10px; }
+.escuchar-botones a {
+  flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none;
+}
+
 /* Barra inferior */
 nav.pestanas {
   display: flex; border-top: 1px solid var(--linea); background: var(--papel-claro);

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
-import { VILLANCICOS, type Estrofa } from "../datos";
+import { VILLANCICOS, enlacesEscuchar, type Estrofa } from "../datos";
 import { usePantallaEncendida, useTamanoLetra, useTema } from "../hooks";
-import { IconoAdelante, IconoAtras, IconoContraste, IconoEstrella, IconoLuna } from "../iconos";
+import { IconoAdelante, IconoAtras, IconoContraste, IconoEstrella, IconoExterno, IconoLuna } from "../iconos";
 import { estaNoche, favoritos, useEstaNoche, useFavoritos } from "../listas";
 import { ir } from "../ruta";
 
@@ -21,6 +21,28 @@ function EstrofaVista({ estrofa, tamano }: { estrofa: Estrofa; tamano: number })
     default:
       return <p className="verso" style={{ fontSize: tamano }}>{estrofa.texto}</p>;
   }
+}
+
+/** Al final de la letra: buscar el villancico en YouTube o Spotify (abre la app o la web; necesita conexión). */
+function Escuchar({ titulo, enlaces }: { titulo: string; enlaces: { youtube: string; spotify: string } }) {
+  const servicios = [
+    ["YouTube", enlaces.youtube],
+    ["Spotify", enlaces.spotify],
+  ] as const;
+  return (
+    <section className="escuchar" aria-labelledby="escuchar-titulo">
+      <h3 id="escuchar-titulo">Escúchalo</h3>
+      <p>Busca cómo se canta. Se abre fuera de la app y necesita conexión.</p>
+      <div className="escuchar-botones">
+        {servicios.map(([nombre, url]) => (
+          <a key={nombre} className="btn-claro" href={url} target="_blank" rel="noopener noreferrer"
+            aria-label={`Buscar «${titulo}» en ${nombre} (se abre fuera de la app)`}>
+            {nombre} <IconoExterno tam={18} />
+          </a>
+        ))}
+      </div>
+    </section>
+  );
 }
 
 export function Letra({ indice, desdeNoche = false }: { indice: number; desdeNoche?: boolean }) {
@@ -104,6 +126,7 @@ export function Letra({ indice, desdeNoche = false }: { indice: number; desdeNoc
           {v.estrofas.map((e, i) => (
             <EstrofaVista key={i} estrofa={e} tamano={tamano} />
           ))}
+          <Escuchar titulo={v.titulo} enlaces={enlacesEscuchar(v)} />
         </div>
       </main>
 
