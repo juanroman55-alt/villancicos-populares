@@ -17,11 +17,35 @@
   --crema: #fbf4e6;
   --crema-suave: #eadbc4;
   --resaltado: #f1d79a;
+  --texto-boton: #4a1420; /* texto de los botones claros (Anterior, Siguiente…) */
+  --marca-fondo: #7a1f2b; /* contador de la pestaña y botón de confirmar */
+  --marca-texto: #fbf4e6;
+  --exterior: #2b0b12; /* a los lados de la app en pantallas anchas */
   --arriba: env(safe-area-inset-top, 0px);
   --abajo: env(safe-area-inset-bottom, 0px);
+  color-scheme: light;
+}
+
+/* Modo noche: fondo oscuro y letra clara, para leer en la calle sin deslumbrar.
+   Las cabeceras y la portada ya son oscuras y no cambian. Todos los textos superan 4.5:1 de contraste. */
+:root[data-tema="noche"] {
+  --vino-texto: #eba59b;     /* estribillos y pestaña activa */
+  --albero-osc: #d9ae62;     /* números del índice y etiqueta «Estribillo» */
+  --papel: #1e0e12;
+  --papel-claro: #2a161b;
+  --tinta: #f1e4d0;
+  --tinta-suave: #bfa992;
+  --linea: #3a2329;
+  --linea-osc: #4d3037;
+  --resaltado: #7a5a12;
+  --texto-boton: #eba59b;
+  --marca-fondo: #eba59b;
+  --marca-texto: #1e0e12;
+  --exterior: #0f0608;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; background: #2b0b12; }
+html, body { margin: 0; height: 100%; background: var(--exterior); }
 body {
   display: flex;
   justify-content: center;
@@ -144,6 +168,8 @@ button:disabled { cursor: default; opacity: 0.4; }
   width: 44px; height: 44px; border: none; background: transparent; color: var(--crema);
   display: flex; align-items: center; justify-content: center; border-radius: 10px;
 }
+.tam .btn-tema { display: flex; align-items: center; justify-content: center; margin-right: 8px; }
+.btn-tema[aria-pressed="true"] { background: var(--albero); border-color: var(--albero); color: #3a0f18; }
 .tam { display: flex; align-items: center; gap: 6px; }
 .tam button {
   width: 44px; height: 44px; border: 1px solid #8c5a3c; border-radius: 10px;
@@ -169,7 +195,7 @@ button:disabled { cursor: default; opacity: 0.4; }
 .navegar { display: flex; gap: 10px; padding: 10px 16px; border-top: 1px solid var(--linea); background: var(--papel); }
 .navegar button {
   flex: 1; min-height: 48px; border: 1px solid var(--linea-osc); border-radius: 12px;
-  background: var(--papel-claro); color: var(--vino); font-size: 15px;
+  background: var(--papel-claro); color: var(--texto-boton); font-size: 15px;
   display: flex; align-items: center; justify-content: center; gap: 4px;
 }
 
@@ -202,9 +228,9 @@ mark { background: var(--resaltado); color: var(--tinta); padding: 0 2px; border
 .acciones-letra { padding: 0 12px; margin: 2px 0 -6px; }
 .btn-claro {
   min-height: 48px; padding: 0 18px; border: 1px solid var(--linea-osc); border-radius: 12px;
-  background: var(--papel-claro); color: var(--vino); font-size: 16px;
+  background: var(--papel-claro); color: var(--texto-boton); font-size: 16px;
 }
-.btn-claro.peligro { background: var(--vino-texto); border-color: var(--vino-texto); color: var(--crema); }
+.btn-claro.peligro { background: var(--marca-fondo); border-color: var(--marca-fondo); color: var(--marca-texto); }
 .noche-vacia { display: flex; flex-direction: column; align-items: center; }
 .noche-vacia .vacio { text-align: center; }
 .lista-noche { list-style: none; margin: 0; padding: 0; }
@@ -232,6 +258,6 @@ nav.pestanas button[aria-current="page"] { color: var(--vino-texto); font-weight
 .con-contador { position: relative; display: flex; }
 .contador {
   position: absolute; top: -6px; right: -13px; min-width: 18px; height: 18px; padding: 0 5px;
-  border-radius: 9px; background: var(--vino-texto); color: var(--crema);
+  border-radius: 9px; background: var(--marca-fondo); color: var(--marca-texto);
   font-size: 11px; font-weight: 700; line-height: 18px; text-align: center;
 }

@@ -8,6 +8,9 @@ import "@fontsource/literata/latin-600.css";
 import "@fontsource/literata/latin-400-italic.css";
 import "./estilos.css";
 import { App } from "./App";
+import { aplicarTema } from "./hooks";
+
+aplicarTema(); // modo noche o día, antes de pintar la primera pantalla
 
 createRoot(document.getElementById("app")!).render(
   <StrictMode>

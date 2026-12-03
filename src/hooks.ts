@@ -1,4 +1,56 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
+
+// ---- Modo noche ----
+// Si la persona no ha elegido nada, se sigue el ajuste del móvil (modo oscuro del sistema).
+// Lo que elija con el botón se recuerda entre sesiones.
+export type Tema = "dia" | "noche";
+const CLAVE_TEMA = "zambomba.tema";
+const sistemaOscuro = window.matchMedia("(prefers-color-scheme: dark)");
+const oyentesTema = new Set<() => void>();
+
+function temaElegido(): Tema | null {
+  try {
+    const t = localStorage.getItem(CLAVE_TEMA);
+    return t === "dia" || t === "noche" ? t : null;
+  } catch {
+    return null;
+  }
+}
+
+let temaActual: Tema = temaElegido() ?? (sistemaOscuro.matches ? "noche" : "dia");
+
+/** Pone el tema en la página. Se llama al arrancar, antes de pintar nada, para que no haya parpadeo. */
+export function aplicarTema(t: Tema = temaActual) {
+  temaActual = t;
+  document.documentElement.dataset.tema = t;
+  oyentesTema.forEach((f) => f());
+}
+
+sistemaOscuro.addEventListener("change", (e) => {
+  if (!temaElegido()) aplicarTema(e.matches ? "noche" : "dia");
+});
+
+export function useTema() {
+  const tema = useSyncExternalStore(
+    (f) => {
+      oyentesTema.add(f);
+      return () => {
+        oyentesTema.delete(f);
+      };
+    },
+    () => temaActual,
+  );
+  const alternar = useCallback(() => {
+    const nuevo: Tema = temaActual === "noche" ? "dia" : "noche";
+    try {
+      localStorage.setItem(CLAVE_TEMA, nuevo);
+    } catch {
+      // Sin almacenamiento: el cambio dura mientras la app esté abierta.
+    }
+    aplicarTema(nuevo);
+  }, []);
+  return { tema, alternar };
+}
 
 export const TAMANOS = [15, 17, 20, 24, 28] as const;
 const TAMANO_INICIAL = 1; // 17 px

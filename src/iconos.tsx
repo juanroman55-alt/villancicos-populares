@@ -33,6 +33,13 @@ export const IconoLupa = (p: Props) => (
 export const IconoEstrella = (p: Props) => (
   <Icono grosor={1.8} {...p}><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" /></Icono>
 );
+/** Círculo medio relleno: el botón del modo noche. */
+export const IconoContraste = (p: Props) => (
+  <Icono grosor={1.8} {...p}>
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none" />
+  </Icono>
+);
 export const IconoLuna = (p: Props) => (
   <Icono grosor={1.8} {...p}><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" /></Icono>
 );

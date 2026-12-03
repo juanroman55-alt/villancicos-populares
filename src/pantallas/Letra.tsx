@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { VILLANCICOS, type Estrofa } from "../datos";
-import { usePantallaEncendida, useTamanoLetra } from "../hooks";
-import { IconoAdelante, IconoAtras, IconoEstrella, IconoLuna } from "../iconos";
+import { usePantallaEncendida, useTamanoLetra, useTema } from "../hooks";
+import { IconoAdelante, IconoAtras, IconoContraste, IconoEstrella, IconoLuna } from "../iconos";
 import { estaNoche, favoritos, useEstaNoche, useFavoritos } from "../listas";
 import { ir } from "../ruta";
 
@@ -40,6 +40,7 @@ export function Letra({ indice, desdeNoche = false }: { indice: number; desdeNoc
   const abrir = (id: string) => ir({ pantalla: "letra", id, desdeNoche: enModoLista }, true);
 
   const { tamano, puedeBajar, puedeSubir, cambiar } = useTamanoLetra();
+  const { tema, alternar: alternarTema } = useTema();
   const contenido = useRef<HTMLDivElement>(null);
   const titulo = useRef<HTMLHeadingElement>(null);
 
@@ -69,6 +70,9 @@ export function Letra({ indice, desdeNoche = false }: { indice: number; desdeNoc
             </button>
           )}
           <div className="tam">
+            <button type="button" className="btn-tema" aria-label="Modo noche" aria-pressed={tema === "noche"} onClick={alternarTema}>
+              <IconoContraste />
+            </button>
             <button type="button" aria-label="Letra más pequeña" style={{ fontSize: 15 }} disabled={!puedeBajar} onClick={() => cambiar(-1)}>
               A−
             </button>
